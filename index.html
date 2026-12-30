@@ -875,17 +875,21 @@ p.syn{margin:0;font-size:12.5px;color:var(--fg2)}
 @media (max-width:760px){.sy.syr{flex-wrap:wrap}.sy.syr .syo{margin-left:auto}}
 @media (max-width:760px){.qsg.n2{grid-template-columns:1fr}.qta h4,.qtb h4{flex-wrap:wrap}.qta h4 small,.qtb h4 small{flex:1 1 100%;margin:0}.qsh{flex-wrap:wrap}.qsh h5{flex:1 1 70%}}
 /* fenêtre du thème : constats dépliables */
-.cit{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px 17px}
+.cit{display:flex;flex-direction:column;align-items:flex-start;gap:5px;margin:6px 0 4px 17px}
 .cib{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;line-height:1.2;padding:4px 10px;border-radius:999px;border:1px solid}
 .cib:focus-visible{outline:2px solid var(--bleu);outline-offset:2px}
 .cib .cibv{display:inline-block;font-size:10px;transition:transform .15s}
 .cib[aria-expanded="true"] .cibv{transform:rotate(180deg)}
-p.cix{margin:4px 0 6px 17px;padding:6px 10px;font-size:13.5px;line-height:1.55;color:var(--fg1);border-left:3px solid;border-radius:0}
-p.cix{border-color:#C9CDE3;background:#F7F8FC}
+.cit>p.cix{flex:none;width:100%;box-sizing:border-box;margin:0 0 2px;padding:6px 10px;font-size:13.5px;line-height:1.55;color:var(--fg1);border-left:3px solid;border-radius:0}
+.cit>p.cix{border-color:#C9CDE3;background:#F7F8FC}
 /* fenêtre du thème : boutons du volet */
-.bapx{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px;padding:10px 0;border-top:1px solid #EEEBE6;border-bottom:1px solid #EEEBE6}
-.bap{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid}
-.bap small{font-weight:500;font-size:12px;opacity:1}
+.bapx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 6px;padding:10px 0;border-top:1px solid #EEEBE6;border-bottom:1px solid #EEEBE6}
+.bap{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;text-align:center;font-size:13.5px;font-weight:600;line-height:1.25;padding:8px 10px;border-radius:12px;border:1px solid}
+.bapl{display:block}
+.bapl>span{margin-right:5px}
+.bmodal.vo .bap{font-size:13px;padding:8px 6px}.bmodal.vo .bap small{font-size:11.5px}
+.bap small{display:block;font-weight:500;font-size:12px;opacity:1}
+.bap small:empty{display:none}
 .bap:focus-visible{outline:2px solid var(--bleu);outline-offset:2px}
 #bmBody .blk>.btst,#bmBody .blk>details.fold.bd{display:none}
 /* volet de droite */
@@ -903,6 +907,7 @@ p.cix{border-color:#C9CDE3;background:#F7F8FC}
 #bVb details.fold>summary{display:none}
 #bVb .in{padding:0}
 #bVb .btst{margin:0}
+@media (max-width:480px){.bap{font-size:12.5px;padding:7px 6px}.bap small{font-size:11px}}
 /* volet : contenus ajustés à sa largeur */
 #bVb{container-type:inline-size}
 #bVb table{min-width:0;font-size:13px}
@@ -2294,10 +2299,16 @@ function APP() {
   function plw(k) { var x = PLAB[k] || k; return x.charAt(0).toLowerCase() + x.slice(1); }
   // constat : « Ce que cela signifie », « Recommandation », « À se demander ensemble » dépliables
   var CIT = [{k:'s', e:'💡', l:'Ce que cela signifie', f:function (x) { return (x.sens || '').trim(); }}, {k:'r', e:'🎯', l:'Recommandation', f:function (x) { return x.reco || ''; }}, {k:'q', e:'💬', l:'À se demander ensemble', f:function (x) { return x.qa || ''; }}];
+  function gtCount(el) {
+    var d = el.querySelector(BVK.graph.s); if (!d) return '';
+    var vis = function (x) { var h = x.closest('[hidden]'); return !(h && d.contains(h)); }, g = Array.prototype.filter.call(d.querySelectorAll('.chart'), vis).length, t = Array.prototype.filter.call(d.querySelectorAll('table'), vis).length, o = [];
+    if (g) o.push(g + (g > 1 ? ' graphiques' : ' graphique')); if (t) o.push(t + (t > 1 ? ' tableaux' : ' tableau'));
+    return o.join(', ');
+  }
   function ciTog(id, x) {
-    var b = '', p = '';
-    CIT.forEach(function (c) { var v = c.f(x); if (!v) return; var pid = 'cx-' + id + '-' + c.k; b += '<button type="button" class="cib ' + c.k + '" aria-expanded="false" aria-controls="' + pid + '"><span aria-hidden="true">' + c.e + '</span>' + c.l + '<span class="cibv" aria-hidden="true">▾</span></button>'; p += '<p class="cix ' + c.k + '" id="' + pid + '" hidden>' + v + '</p>'; });
-    return b ? '<div class="cit">' + b + '</div>' + p : '';
+    var b = '';
+    CIT.forEach(function (c) { var v = c.f(x); if (!v) return; var pid = 'cx-' + id + '-' + c.k; b += '<button type="button" class="cib ' + c.k + '" aria-expanded="false" aria-controls="' + pid + '"><span aria-hidden="true">' + c.e + '</span>' + c.l + '<span class="cibv" aria-hidden="true">▾</span></button><p class="cix ' + c.k + '" id="' + pid + '" hidden>' + v + '</p>'; });
+    return b ? '<div class="cit">' + b + '</div>' : '';
   }
   document.addEventListener('click', function (e) {
     var b = e.target.closest ? e.target.closest('button.cib') : null; if (!b) return;
@@ -2339,9 +2350,9 @@ function APP() {
       var bch = o.its.length ? o.its.map(function (x, j) { return '<div class="ci ' + x.k + '"><p><span class="cdot ' + x.k + '" title="' + KLAB[x.k] + '"></span>' + x.txt + '</p>' + ciTog(o.b.id + '-' + j, x) + '</div>'; }).join('') : '<div class="ci n"><p><span class="cdot n"></span>Pas d\'écart marqué avec les territoires proches sur ce thème : voir les graphiques et tableaux.</p></div>';
       el.querySelector('.bc').innerHTML = bch;
       var bx = el.querySelector('.bapx');
-      if (bx) bx.innerHTML = '<button type="button" class="bap t" data-vp="tests" aria-pressed="false"><span aria-hidden="true">🧪</span>Les tests du thème<small>' + TESTS[o.b.id].filter(function (x) { return p.items.some(function (y) { return y.th === x.th && y.k === 'a'; }); }).length + '/' + TESTS[o.b.id].length + ' positifs</small></button>' +
-        '<button type="button" class="bap g" data-vp="graph" aria-pressed="false"><span aria-hidden="true">📊</span>Graphiques et tableaux</button>' +
-        '<button type="button" class="bap p" data-vp="pistes" aria-pressed="false"><span aria-hidden="true">🛠️</span>Pistes d\'action<small>effet <b class="bpe" data-b="' + o.b.id + '"></b></small></button>';
+      if (bx) bx.innerHTML = '<button type="button" class="bap t" data-vp="tests" aria-pressed="false"><span class="bapl"><span aria-hidden="true">🧪</span>Les tests du thème</span><small>' + TESTS[o.b.id].filter(function (x) { return p.items.some(function (y) { return y.th === x.th && y.k === 'a'; }); }).length + '/' + TESTS[o.b.id].length + ' positifs</small></button>' +
+        '<button type="button" class="bap g" data-vp="graph" aria-pressed="false"><span class="bapl"><span aria-hidden="true">📊</span>Graphiques et tableaux</span><small>' + gtCount(el) + '</small></button>' +
+        '<button type="button" class="bap p" data-vp="pistes" aria-pressed="false"><span class="bapl"><span aria-hidden="true">🛠️</span>Pistes d\'action</span><small>effet <b class="bpe" data-b="' + o.b.id + '"></b></small></button>';
       var bt = el.querySelector('.btst'), nh = TESTS[o.b.id].filter(function (x) { return p.items.some(function (y) { return y.th === x.th && y.k === 'a'; }); }).length;
       if (bt) bt.innerHTML = '<details class="fold bd btf"><summary>' + LGCHEV.replace('lgv', 'fchev') + '<div><h3>Les tests du thème</h3><small>' + nh + ' positif' + (nh > 1 ? 's' : '') + ' sur ' + TESTS[o.b.id].length + ' ; chaque test positif suggère des pistes</small></div><span class="hint"><span class="o">Afficher</span><span class="c">Masquer</span></span></summary><div class="in">' + lookVs(o.b.look, o.b.vs) + themeTests(o.b.id, p) + '</div></details>';
       var ids = BLEV[o.b.id].slice().sort(function (a, b) { return (p.lev[b] ? 1 : 0) - (p.lev[a] ? 1 : 0); });
