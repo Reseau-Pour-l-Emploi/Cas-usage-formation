@@ -2,7 +2,7 @@
 
 Parcours guidé dans les données du tableau de bord du Réseau pour l'emploi : **« Envoyons-nous les bonnes personnes dans les bonnes formations (dispositif et métier) ? »**
 
-Page principale : un **diagnostic en arbre de questions** rédigé dès le choix du territoire (comme le cas d'usage RSA : ce qui s'impose, puis ce que nous décidons dans l'ordre du parcours), la **comparaison des territoires** d'un département ou d'une région, puis la préparation de l'action (fiche « Pistes de réflexion », plan, territoires proches dont s'inspirer, récapitulatif exportable). La version précédente, parcours guidé en trois étapes (Situer, Comprendre, Agir), reste disponible dans `v1/`. Méthode exploratoire : une approche parmi d'autres, à compléter avec les partenaires.
+Page principale : un **diagnostic en quatre étapes** rédigé dès le choix du territoire (résultats, origine de l'écart, où agir : ce qui s'impose puis ce que nous décidons dans l'ordre du parcours, pistes d'action), le détail s'ouvrant en fenêtre ; la **comparaison des territoires** d'un département ou d'une région, puis la préparation de l'action (fiche « Pistes de réflexion », plan, territoires proches dont s'inspirer, récapitulatif exportable). La version précédente, parcours guidé en trois étapes (Situer, Comprendre, Agir), reste disponible dans `v1/`. Méthode exploratoire : une approche parmi d'autres, à compléter avec les partenaires.
 
 > Les données livrées dans `data/` sont **fictives** (14 CLPE inventés). Elles servent de modèle de format.
 
