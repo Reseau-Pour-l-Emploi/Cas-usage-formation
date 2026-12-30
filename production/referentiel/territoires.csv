@@ -1,0 +1,364 @@
+﻿code_clpe;libelle_clpe;code_departement;libelle_departement;code_region;libelle_region;code_tdb_clpe;code_tdb_departement;code_tdb_region
+CLPE01001;Dombes - Saône - Côtière;01;Ain;84;Auvergne-Rhône-Alpes;CLPE01001;01;84
+CLPE01002;Grand Bourg Agglomération - Bresse - Veyle;01;Ain;84;Auvergne-Rhône-Alpes;CLPE01002;01;84
+CLPE01003;Haut Bugey Agglomération - Valserhône - Pays de Gex;01;Ain;84;Auvergne-Rhône-Alpes;CLPE01003;01;84
+CLPE01004;Plaine de Lain - Bugey Sud - Rives de l'Ain Pays du Cerdon;01;Ain;84;Auvergne-Rhône-Alpes;CLPE01004;01;84
+CLPE02001;Château-Thierry;02;Aisne;32;Hauts-de-France;CLPE02001;02;32
+CLPE02002;Laon;02;Aisne;32;Hauts-de-France;CLPE02002;02;32
+CLPE02003;Saint-Quentin;02;Aisne;32;Hauts-de-France;CLPE02003;02;32
+CLPE02004;Soissons;02;Aisne;32;Hauts-de-France;CLPE02004;02;32
+CLPE02005;Vervins;02;Aisne;32;Hauts-de-France;CLPE02005;02;32
+CLPE03001;Montluçon;03;Allier;84;Auvergne-Rhône-Alpes;CLPE03001;03;84
+CLPE03002;Moulins;03;Allier;84;Auvergne-Rhône-Alpes;CLPE03002;03;84
+CLPE03003;Vichy;03;Allier;84;Auvergne-Rhône-Alpes;CLPE03003;03;84
+CLPE04001;Alpes-de-Haute-Provence;04;Alpes-de-Haute-Provence;93;Provence-Alpes-Côte d'Azur;CLPE04001;04;93
+CLPE05001;Hautes-Alpes;05;Hautes-Alpes;93;Provence-Alpes-Côte d'Azur;CLPE05001;05;93
+CLPE06001;Grasse;06;Alpes-Maritimes;93;Provence-Alpes-Côte d'Azur;CLPE06001;06;93
+CLPE06002;Nice;06;Alpes-Maritimes;93;Provence-Alpes-Côte d'Azur;CLPE06002;06;93
+CLPE07001;Annonay;07;Ardèche;84;Auvergne-Rhône-Alpes;CLPE07001;07;84
+CLPE07002;Aubenas;07;Ardèche;84;Auvergne-Rhône-Alpes;CLPE07002;07;84
+CLPE07003;Centre Ardèche;07;Ardèche;84;Auvergne-Rhône-Alpes;CLPE07003;07;84
+CLPE08001;Charleville-Mézières;08;Ardennes;44;Grand Est;CLPE08001;08;44
+CLPE08002;Rethel;08;Ardennes;44;Grand Est;CLPE08002;08;44
+CLPE08003;Revin;08;Ardennes;44;Grand Est;CLPE08003;08;44
+CLPE08004;Sedan;08;Ardennes;44;Grand Est;CLPE08004;08;44
+CLPE09001;Couserans;09;Ariège;76;Occitanie;CLPE09001;09;76
+CLPE09002;Pays des Pyrénées Cathares;09;Ariège;76;Occitanie;CLPE09002;09;76
+CLPE09003;Vallée de l'Ariège;09;Ariège;76;Occitanie;CLPE09003;09;76
+CLPE10001;Bar-sur-Aube;10;Aube;44;Grand Est;CLPE10001;10;44
+CLPE10002;Nogent-sur-Seine;10;Aube;44;Grand Est;CLPE10002;10;44
+CLPE10003;Troyes;10;Aube;44;Grand Est;CLPE10003;10;44
+CLPE11001;Carcassonne;11;Aude;76;Occitanie;CLPE11001;11;76
+CLPE11002;Limoux;11;Aude;76;Occitanie;CLPE11002;11;76
+CLPE11003;Narbonne;11;Aude;76;Occitanie;CLPE11003;11;76
+CLPE12001;Millau;12;Aveyron;76;Occitanie;CLPE12001;12;76
+CLPE12002;Rodez;12;Aveyron;76;Occitanie;CLPE12002;12;76
+CLPE12003;Villefranche de Rouergue;12;Aveyron;76;Occitanie;CLPE12003;12;76
+CLPE13001;Aix-en-Provence;13;Bouches-du-Rhône;93;Provence-Alpes-Côte d'Azur;CLPE13001;13;93
+CLPE13002;Arles;13;Bouches-du-Rhône;93;Provence-Alpes-Côte d'Azur;CLPE13002;13;93
+CLPE13003;Istres;13;Bouches-du-Rhône;93;Provence-Alpes-Côte d'Azur;CLPE13003;13;93
+CLPE13004;Marseille;13;Bouches-du-Rhône;93;Provence-Alpes-Côte d'Azur;CLPE13004;13;93
+CLPE14001;Bayeux;14;Calvados;28;Normandie;CLPE14001;14;28
+CLPE14002;Caen;14;Calvados;28;Normandie;CLPE14002;14;28
+CLPE14003;Lisieux;14;Calvados;28;Normandie;CLPE14003;14;28
+CLPE14004;Vire;14;Calvados;28;Normandie;CLPE14004;14;28
+CLPE15001;Aurillac;15;Cantal;84;Auvergne-Rhône-Alpes;CLPE15001;15;84
+CLPE15002;Mauriac;15;Cantal;84;Auvergne-Rhône-Alpes;CLPE15002;15;84
+CLPE15003;Saint-Flour;15;Cantal;84;Auvergne-Rhône-Alpes;CLPE15003;15;84
+CLPE16001;Angoulême;16;Charente;75;Nouvelle-Aquitaine;CLPE16001;16;75
+CLPE16002;Cognac;16;Charente;75;Nouvelle-Aquitaine;CLPE16002;16;75
+CLPE16003;Nord Charente;16;Charente;75;Nouvelle-Aquitaine;CLPE16003;16;75
+CLPE16004;Sud Charente;16;Charente;75;Nouvelle-Aquitaine;CLPE16004;16;75
+CLPE17001;Jonzac;17;Charente-Maritime;75;Nouvelle-Aquitaine;CLPE17001;17;75
+CLPE17002;La Rochelle;17;Charente-Maritime;75;Nouvelle-Aquitaine;CLPE17002;17;75
+CLPE17003;Rochefort;17;Charente-Maritime;75;Nouvelle-Aquitaine;CLPE17003;17;75
+CLPE17004;Royan;17;Charente-Maritime;75;Nouvelle-Aquitaine;CLPE17004;17;75
+CLPE17005;Saint-Jean-d'Angély;17;Charente-Maritime;75;Nouvelle-Aquitaine;CLPE17005;17;75
+CLPE17006;Saintes;17;Charente-Maritime;75;Nouvelle-Aquitaine;CLPE17006;17;75
+CLPE18001;Bourges;18;Cher;24;Centre-Val de Loire;CLPE18001;18;24
+CLPE18002;Saint-Amand-Montrond;18;Cher;24;Centre-Val de Loire;CLPE18002;18;24
+CLPE18003;Vierzon;18;Cher;24;Centre-Val de Loire;CLPE18003;18;24
+CLPE19001;Brive la Gaillarde;19;Corrèze;75;Nouvelle-Aquitaine;CLPE19001;19;75
+CLPE19002;Tulle;19;Corrèze;75;Nouvelle-Aquitaine;CLPE19002;19;75
+CLPE19003;Ussel;19;Corrèze;75;Nouvelle-Aquitaine;CLPE19003;19;75
+CLPE21001;Beaune;21;Côte-d'Or;27;Bourgogne-Franche-Comté;CLPE21001;21;27
+CLPE21002;Dijon Hors Métropole;21;Côte-d'Or;27;Bourgogne-Franche-Comté;CLPE21002;21;27
+CLPE21003;Dijon Métropole;21;Côte-d'Or;27;Bourgogne-Franche-Comté;CLPE21003;21;27
+CLPE21004;Montbard;21;Côte-d'Or;27;Bourgogne-Franche-Comté;CLPE21004;21;27
+CLPE22001;Dinan;22;Côtes-d'Armor;53;Bretagne;CLPE22001;22;53
+CLPE22002;Saint-Brieuc;22;Côtes-d'Armor;53;Bretagne;CLPE22002;22;53
+CLPE22003;Trégor Goëlo - Guingamp;22;Côtes-d'Armor;53;Bretagne;CLPE22003;22;53
+CLPE23001;Creuse;23;Creuse;75;Nouvelle-Aquitaine;CLPE23001;23;75
+CLPE24001;Bergerac;24;Dordogne;75;Nouvelle-Aquitaine;CLPE24001;24;75
+CLPE24002;Nontron;24;Dordogne;75;Nouvelle-Aquitaine;CLPE24002;24;75
+CLPE24003;Périgueux;24;Dordogne;75;Nouvelle-Aquitaine;CLPE24003;24;75
+CLPE24004;Sarlat;24;Dordogne;75;Nouvelle-Aquitaine;CLPE24004;24;75
+CLPE25001;Besançon;25;Doubs;27;Bourgogne-Franche-Comté;CLPE25001;25;27
+CLPE25002;Montbéliard;25;Doubs;27;Bourgogne-Franche-Comté;CLPE25002;25;27
+CLPE25003;Pontarlier;25;Doubs;27;Bourgogne-Franche-Comté;CLPE25003;25;27
+CLPE26001;Drôme - Ardèche Centre;26;Drôme;84;Auvergne-Rhône-Alpes;CLPE26001;26;84
+CLPE26002;Drôme - Ardèche Sud;26;Drôme;84;Auvergne-Rhône-Alpes;CLPE26002;26;84
+CLPE26003;Nord Ardèche - Nord Drôme;26;Drôme;84;Auvergne-Rhône-Alpes;CLPE26003;26;84
+CLPE26004;Vallée de la Drôme;26;Drôme;84;Auvergne-Rhône-Alpes;CLPE26004;26;84
+CLPE27001;Bernay;27;Eure;28;Normandie;CLPE27001;27;28
+CLPE27002;Évreux;27;Eure;28;Normandie;CLPE27002;27;28
+CLPE27003;Les Andelys;27;Eure;28;Normandie;CLPE27003;27;28
+CLPE28001;Beauce Dunoise;28;Eure-et-Loir;24;Centre-Val de Loire;CLPE28001;28;24
+CLPE28002;Chartrain;28;Eure-et-Loir;24;Centre-Val de Loire;CLPE28002;28;24
+CLPE28003;Dreux et des Portes Euréliennes d'Île-de-France;28;Eure-et-Loir;24;Centre-Val de Loire;CLPE28003;28;24
+CLPE28004;Perche - Nogent;28;Eure-et-Loir;24;Centre-Val de Loire;CLPE28004;28;24
+CLPE29001;Brest;29;Finistère;53;Bretagne;CLPE29001;29;53
+CLPE29002;Centre-Ouest Bretagne;29;Finistère;53;Bretagne;CLPE29002;29;53
+CLPE29003;Cornouaille;29;Finistère;53;Bretagne;CLPE29003;29;53
+CLPE29004;Morlaix;29;Finistère;53;Bretagne;CLPE29004;29;53
+CLPE2A001;Ajaccio;2A;Corse-du-Sud;94;Corse;CLPE2A001;2A;94
+CLPE2A002;Sartène - Porto-Vecchio;2A;Corse-du-Sud;94;Corse;CLPE2A002;2A;94
+CLPE2B001;Bastia;2B;Haute-Corse;94;Corse;CLPE2B001;2B;94
+CLPE2B002;Centre Corse - Balagne;2B;Haute-Corse;94;Corse;CLPE2B002;2B;94
+CLPE2B003;Plaine Orientale;2B;Haute-Corse;94;Corse;CLPE2B003;2B;94
+CLPE30001;Gard Centre-Sud;30;Gard;76;Occitanie;CLPE30001;30;76
+CLPE30002;Gard Nord-Est;30;Gard;76;Occitanie;CLPE30002;30;76
+CLPE30003;Gard Nord-Ouest;30;Gard;76;Occitanie;CLPE30003;30;76
+CLPE31001;Muret;31;Haute-Garonne;76;Occitanie;CLPE31001;31;76
+CLPE31002;Nord Haute-Garonne;31;Haute-Garonne;76;Occitanie;CLPE31002;31;76
+CLPE31003;Saint-Gaudens;31;Haute-Garonne;76;Occitanie;CLPE31003;31;76
+CLPE31004;Toulouse Métropole;31;Haute-Garonne;76;Occitanie;CLPE31004;31;76
+CLPE32001;Condom;32;Gers;76;Occitanie;CLPE32001;32;76
+CLPE32002;L'Isle Jourdain - Auch;32;Gers;76;Occitanie;CLPE32002;32;76
+CLPE33001;Bassin d'Arcachon et du Val de l'Eyre;33;Gironde;75;Nouvelle-Aquitaine;CLPE33001;33;75
+CLPE33002;Bordeaux Hors Métropole;33;Gironde;75;Nouvelle-Aquitaine;CLPE33002;33;75
+CLPE33003;Bordeaux Métropole;33;Gironde;75;Nouvelle-Aquitaine;CLPE33003;33;75
+CLPE33004;Grand Libournais;33;Gironde;75;Nouvelle-Aquitaine;CLPE33004;33;75
+CLPE33005;Haute Gironde;33;Gironde;75;Nouvelle-Aquitaine;CLPE33005;33;75
+CLPE33006;Médoc;33;Gironde;75;Nouvelle-Aquitaine;CLPE33006;33;75
+CLPE33007;Sud Gironde;33;Gironde;75;Nouvelle-Aquitaine;CLPE33007;33;75
+CLPE34001;Béziers;34;Hérault;76;Occitanie;CLPE34001;34;76
+CLPE34002;Lodève;34;Hérault;76;Occitanie;CLPE34002;34;76
+CLPE34003;Montpellier;34;Hérault;76;Occitanie;CLPE34003;34;76
+CLPE35001;Redon;35;Ille-et-Vilaine;53;Bretagne;CLPE35001;35;53
+CLPE35002;Rennes;35;Ille-et-Vilaine;53;Bretagne;CLPE35002;35;53
+CLPE35003;Saint-Malo;35;Ille-et-Vilaine;53;Bretagne;CLPE35003;35;53
+CLPE35004;Vitré - Fougères;35;Ille-et-Vilaine;53;Bretagne;CLPE35004;35;53
+CLPE36001;Châteauroux;36;Indre;24;Centre-Val de Loire;CLPE36001;36;24
+CLPE36002;Issoudun;36;Indre;24;Centre-Val de Loire;CLPE36002;36;24
+CLPE36003;La Châtre;36;Indre;24;Centre-Val de Loire;CLPE36003;36;24
+CLPE36004;Le Blanc;36;Indre;24;Centre-Val de Loire;CLPE36004;36;24
+CLPE37001;Amboise;37;Indre-et-Loire;24;Centre-Val de Loire;CLPE37001;37;24
+CLPE37002;Chinon;37;Indre-et-Loire;24;Centre-Val de Loire;CLPE37002;37;24
+CLPE37003;Loches;37;Indre-et-Loire;24;Centre-Val de Loire;CLPE37003;37;24
+CLPE37004;Tours;37;Indre-et-Loire;24;Centre-Val de Loire;CLPE37004;37;24
+CLPE38001;Alpes Sud Isère et Vercors;38;Isère;84;Auvergne-Rhône-Alpes;CLPE38001;38;84
+CLPE38002;Grenoble Centre;38;Isère;84;Auvergne-Rhône-Alpes;CLPE38002;38;84
+CLPE38003;La Tour du Pin;38;Isère;84;Auvergne-Rhône-Alpes;CLPE38003;38;84
+CLPE38004;Vienne;38;Isère;84;Auvergne-Rhône-Alpes;CLPE38004;38;84
+CLPE39001;Dole;39;Jura;27;Bourgogne-Franche-Comté;CLPE39001;39;27
+CLPE39002;Lons-le-Saunier;39;Jura;27;Bourgogne-Franche-Comté;CLPE39002;39;27
+CLPE39003;Saint-Claude;39;Jura;27;Bourgogne-Franche-Comté;CLPE39003;39;27
+CLPE40001;Est Landes;40;Landes;75;Nouvelle-Aquitaine;CLPE40001;40;75
+CLPE40002;Nord-Ouest Landes;40;Landes;75;Nouvelle-Aquitaine;CLPE40002;40;75
+CLPE40003;Sud-Ouest Landes;40;Landes;75;Nouvelle-Aquitaine;CLPE40003;40;75
+CLPE41001;Blois;41;Loir-et-Cher;24;Centre-Val de Loire;CLPE41001;41;24
+CLPE41002;Romorantin-Lanthenay;41;Loir-et-Cher;24;Centre-Val de Loire;CLPE41002;41;24
+CLPE41003;Vendôme;41;Loir-et-Cher;24;Centre-Val de Loire;CLPE41003;41;24
+CLPE42001;Loire Sud;42;Loire;84;Auvergne-Rhône-Alpes;CLPE42001;42;84
+CLPE42002;Montbrison;42;Loire;84;Auvergne-Rhône-Alpes;CLPE42002;42;84
+CLPE42003;Roanne;42;Loire;84;Auvergne-Rhône-Alpes;CLPE42003;42;84
+CLPE43001;Brioude;43;Haute-Loire;84;Auvergne-Rhône-Alpes;CLPE43001;43;84
+CLPE43002;Le Puy-en-Velay;43;Haute-Loire;84;Auvergne-Rhône-Alpes;CLPE43002;43;84
+CLPE43003;Yssingeaux;43;Haute-Loire;84;Auvergne-Rhône-Alpes;CLPE43003;43;84
+CLPE44001;Loire-Atlantique Centre;44;Loire-Atlantique;52;Pays de la Loire;CLPE44001;44;52
+CLPE44002;Loire-Atlantique Nord;44;Loire-Atlantique;52;Pays de la Loire;CLPE44002;44;52
+CLPE44003;Loire-Atlantique Ouest;44;Loire-Atlantique;52;Pays de la Loire;CLPE44003;44;52
+CLPE44004;Loire-Atlantique Sud;44;Loire-Atlantique;52;Pays de la Loire;CLPE44004;44;52
+CLPE45001;Gien;45;Loiret;24;Centre-Val de Loire;CLPE45001;45;24
+CLPE45002;Montargis;45;Loiret;24;Centre-Val de Loire;CLPE45002;45;24
+CLPE45003;Orléans;45;Loiret;24;Centre-Val de Loire;CLPE45003;45;24
+CLPE45004;Pithiviers;45;Loiret;24;Centre-Val de Loire;CLPE45004;45;24
+CLPE46001;Cahors;46;Lot;76;Occitanie;CLPE46001;46;76
+CLPE46002;Figeac;46;Lot;76;Occitanie;CLPE46002;46;76
+CLPE46003;Souillac;46;Lot;76;Occitanie;CLPE46003;46;76
+CLPE47001;Agen;47;Lot-et-Garonne;75;Nouvelle-Aquitaine;CLPE47001;47;75
+CLPE47002;Marmande;47;Lot-et-Garonne;75;Nouvelle-Aquitaine;CLPE47002;47;75
+CLPE47003;Villeneuve-sur-Lot;47;Lot-et-Garonne;75;Nouvelle-Aquitaine;CLPE47003;47;75
+CLPE48001;Nord Lozère;48;Lozère;76;Occitanie;CLPE48001;48;76
+CLPE48002;Sud Lozère;48;Lozère;76;Occitanie;CLPE48002;48;76
+CLPE49001;Angers;49;Maine-et-Loire;52;Pays de la Loire;CLPE49001;49;52
+CLPE49002;Cholet;49;Maine-et-Loire;52;Pays de la Loire;CLPE49002;49;52
+CLPE49003;Saumur;49;Maine-et-Loire;52;Pays de la Loire;CLPE49003;49;52
+CLPE49004;Segré;49;Maine-et-Loire;52;Pays de la Loire;CLPE49004;49;52
+CLPE50001;Centre Manche;50;Manche;28;Normandie;CLPE50001;50;28
+CLPE50002;Cotentin;50;Manche;28;Normandie;CLPE50002;50;28
+CLPE50003;Sud Manche;50;Manche;28;Normandie;CLPE50003;50;28
+CLPE51001;Châlons-en-Champagne;51;Marne;44;Grand Est;CLPE51001;51;44
+CLPE51002;Epernay;51;Marne;44;Grand Est;CLPE51002;51;44
+CLPE51003;Reims;51;Marne;44;Grand Est;CLPE51003;51;44
+CLPE51004;Sézanne;51;Marne;44;Grand Est;CLPE51004;51;44
+CLPE51005;Vitry-le-François;51;Marne;44;Grand Est;CLPE51005;51;44
+CLPE52001;Chaumont;52;Haute-Marne;44;Grand Est;CLPE52001;52;44
+CLPE52002;Langres;52;Haute-Marne;44;Grand Est;CLPE52002;52;44
+CLPE52003;Saint-Dizier;52;Haute-Marne;44;Grand Est;CLPE52003;52;44
+CLPE53001;Mayenne Centre;53;Mayenne;52;Pays de la Loire;CLPE53001;53;52
+CLPE53002;Mayenne Nord;53;Mayenne;52;Pays de la Loire;CLPE53002;53;52
+CLPE53003;Mayenne Sud;53;Mayenne;52;Pays de la Loire;CLPE53003;53;52
+CLPE54001;Briey - Longwy;54;Meurthe-et-Moselle;44;Grand Est;CLPE54001;54;44
+CLPE54002;Lunéville;54;Meurthe-et-Moselle;44;Grand Est;CLPE54002;54;44
+CLPE54003;Nancy - Pont-à-Mousson;54;Meurthe-et-Moselle;44;Grand Est;CLPE54003;54;44
+CLPE54004;Toul;54;Meurthe-et-Moselle;44;Grand Est;CLPE54004;54;44
+CLPE55001;Nord Meuse;55;Meuse;44;Grand Est;CLPE55001;55;44
+CLPE55002;Sud Meuse;55;Meuse;44;Grand Est;CLPE55002;55;44
+CLPE56001;Auray - Vannes;56;Morbihan;53;Bretagne;CLPE56001;56;53
+CLPE56002;Centre Bretagne;56;Morbihan;53;Bretagne;CLPE56002;56;53
+CLPE56003;Lorient;56;Morbihan;53;Bretagne;CLPE56003;56;53
+CLPE57001;Forbach - Boulay - Moselle;57;Moselle;44;Grand Est;CLPE57001;57;44
+CLPE57002;Metz;57;Moselle;44;Grand Est;CLPE57002;57;44
+CLPE57003;Sarrebourg - Château - Salins;57;Moselle;44;Grand Est;CLPE57003;57;44
+CLPE57004;Sarreguemines;57;Moselle;44;Grand Est;CLPE57004;57;44
+CLPE57005;Thionville;57;Moselle;44;Grand Est;CLPE57005;57;44
+CLPE58001;Château-Chinon;58;Nièvre;27;Bourgogne-Franche-Comté;CLPE58001;58;27
+CLPE58002;Clamecy;58;Nièvre;27;Bourgogne-Franche-Comté;CLPE58002;58;27
+CLPE58003;Cosne-Cours-sur-Loire;58;Nièvre;27;Bourgogne-Franche-Comté;CLPE58003;58;27
+CLPE58004;Nevers;58;Nièvre;27;Bourgogne-Franche-Comté;CLPE58004;58;27
+CLPE59001;Cambrai;59;Nord;32;Hauts-de-France;CLPE59001;59;32
+CLPE59002;Douai;59;Nord;32;Hauts-de-France;CLPE59002;59;32
+CLPE59003;Dunkerque;59;Nord;32;Hauts-de-France;CLPE59003;59;32
+CLPE59004;Lille Metropole;59;Nord;32;Hauts-de-France;CLPE59004;59;32
+CLPE59005;Sambre - Avesnois;59;Nord;32;Hauts-de-France;CLPE59005;59;32
+CLPE59006;Valenciennes;59;Nord;32;Hauts-de-France;CLPE59006;59;32
+CLPE60001;Beauvais;60;Oise;32;Hauts-de-France;CLPE60001;60;32
+CLPE60002;Clermont;60;Oise;32;Hauts-de-France;CLPE60002;60;32
+CLPE60003;Compiegne;60;Oise;32;Hauts-de-France;CLPE60003;60;32
+CLPE60004;Senlis;60;Oise;32;Hauts-de-France;CLPE60004;60;32
+CLPE61001;Argentan - Flers;61;Orne;28;Normandie;CLPE61001;61;28
+CLPE61002;Vimoutiers - L'Aigle - Mortagne;61;Orne;28;Normandie;CLPE61002;61;28
+CLPE61003;Pays d'Alençon et d'Andaine;61;Orne;28;Normandie;CLPE61003;61;28
+CLPE62001;Arras;62;Pas-de-Calais;32;Hauts-de-France;CLPE62001;62;32
+CLPE62002;Béthune;62;Pas-de-Calais;32;Hauts-de-France;CLPE62002;62;32
+CLPE62003;Boulogne;62;Pas-de-Calais;32;Hauts-de-France;CLPE62003;62;32
+CLPE62004;Calais;62;Pas-de-Calais;32;Hauts-de-France;CLPE62004;62;32
+CLPE62005;Lens;62;Pas-de-Calais;32;Hauts-de-France;CLPE62005;62;32
+CLPE62006;Montreuil;62;Pas-de-Calais;32;Hauts-de-France;CLPE62006;62;32
+CLPE62007;Saint-Omer;62;Pas-de-Calais;32;Hauts-de-France;CLPE62007;62;32
+CLPE63001;Clermont Métropole;63;Puy-de-Dôme;84;Auvergne-Rhône-Alpes;CLPE63001;63;84
+CLPE63002;Livradois Forez;63;Puy-de-Dôme;84;Auvergne-Rhône-Alpes;CLPE63002;63;84
+CLPE63003;Riom Limagne Combrailles;63;Puy-de-Dôme;84;Auvergne-Rhône-Alpes;CLPE63003;63;84
+CLPE63004;Sancy Val d'Allier;63;Puy-de-Dôme;84;Auvergne-Rhône-Alpes;CLPE63004;63;84
+CLPE64001;Oloron-Sainte-Marie;64;Pyrénées-Atlantiques;75;Nouvelle-Aquitaine;CLPE64001;64;75
+CLPE64002;Pau;64;Pyrénées-Atlantiques;75;Nouvelle-Aquitaine;CLPE64002;64;75
+CLPE64003;Pays Basque;64;Pyrénées-Atlantiques;75;Nouvelle-Aquitaine;CLPE64003;64;75
+CLPE65001;Argelès Gazost;65;Hautes-Pyrénées;76;Occitanie;CLPE65001;65;76
+CLPE65002;Bagnères de Bigorre;65;Hautes-Pyrénées;76;Occitanie;CLPE65002;65;76
+CLPE65003;Tarbes;65;Hautes-Pyrénées;76;Occitanie;CLPE65003;65;76
+CLPE66001;Céret;66;Pyrénées-Orientales;76;Occitanie;CLPE66001;66;76
+CLPE66002;Perpignan;66;Pyrénées-Orientales;76;Occitanie;CLPE66002;66;76
+CLPE66003;Prades;66;Pyrénées-Orientales;76;Occitanie;CLPE66003;66;76
+CLPE67001;Haguenau - Wissembourg;67;Bas-Rhin;44;Grand Est;CLPE67001;67;44
+CLPE67002;Molsheim;67;Bas-Rhin;44;Grand Est;CLPE67002;67;44
+CLPE67003;Saverne;67;Bas-Rhin;44;Grand Est;CLPE67003;67;44
+CLPE67004;Sélestat - Erstein;67;Bas-Rhin;44;Grand Est;CLPE67004;67;44
+CLPE67005;Strasbourg;67;Bas-Rhin;44;Grand Est;CLPE67005;67;44
+CLPE68001;Altkirch;68;Haut-Rhin;44;Grand Est;CLPE68001;68;44
+CLPE68002;Colmar;68;Haut-Rhin;44;Grand Est;CLPE68002;68;44
+CLPE68003;Mulhouse;68;Haut-Rhin;44;Grand Est;CLPE68003;68;44
+CLPE68004;Saint-Louis;68;Haut-Rhin;44;Grand Est;CLPE68004;68;44
+CLPE68005;Thann - Guebwiller;68;Haut-Rhin;44;Grand Est;CLPE68005;68;44
+CLPE69D01;Rhône Nord;69D;Nouveau Rhône;84;Auvergne-Rhône-Alpes;CLPE69D01;69D;84
+CLPE69D02;Rhône Ouest;69D;Nouveau Rhône;84;Auvergne-Rhône-Alpes;CLPE69D02;69D;84
+CLPE69D03;Rhône Sud 1;69D;Nouveau Rhône;84;Auvergne-Rhône-Alpes;CLPE69D03;69D;84
+CLPE69D04;Rhône Sud 2;69D;Nouveau Rhône;84;Auvergne-Rhône-Alpes;CLPE69D04;69D;84
+CLPE69M01;Les Portes du Sud;69M;Lyon Métropole;84;Auvergne-Rhône-Alpes;CLPE69M01;69M;84
+CLPE69M02;Lônes et Côteaux du Rhône;69M;Lyon Métropole;84;Auvergne-Rhône-Alpes;CLPE69M02;69M;84
+CLPE69M03;Lyon;69M;Lyon Métropole;84;Auvergne-Rhône-Alpes;CLPE69M03;69M;84
+CLPE69M04;Portes des Alpes;69M;Lyon Métropole;84;Auvergne-Rhône-Alpes;CLPE69M04;69M;84
+CLPE69M05;Rhône Amont;69M;Lyon Métropole;84;Auvergne-Rhône-Alpes;CLPE69M05;69M;84
+CLPE69M06;Val de Saône et Plateau Nord;69M;Lyon Métropole;84;Auvergne-Rhône-Alpes;CLPE69M06;69M;84
+CLPE69M07;Val d'Yzeron et Ouest Nord;69M;Lyon Métropole;84;Auvergne-Rhône-Alpes;CLPE69M07;69M;84
+CLPE69M08;Villeurbanne;69M;Lyon Métropole;84;Auvergne-Rhône-Alpes;CLPE69M08;69M;84
+CLPE70001;Gray;70;Haute-Saône;27;Bourgogne-Franche-Comté;CLPE70001;70;27
+CLPE70002;Lure - Luxeuil - Héricourt;70;Haute-Saône;27;Bourgogne-Franche-Comté;CLPE70002;70;27
+CLPE70003;Vesoul;70;Haute-Saône;27;Bourgogne-Franche-Comté;CLPE70003;70;27
+CLPE71001;Autun;71;Saône-et-Loire;27;Bourgogne-Franche-Comté;CLPE71001;71;27
+CLPE71002;Chalon-sur-Saône;71;Saône-et-Loire;27;Bourgogne-Franche-Comté;CLPE71002;71;27
+CLPE71003;Charolles;71;Saône-et-Loire;27;Bourgogne-Franche-Comté;CLPE71003;71;27
+CLPE71004;Louhans;71;Saône-et-Loire;27;Bourgogne-Franche-Comté;CLPE71004;71;27
+CLPE71005;Mâcon;71;Saône-et-Loire;27;Bourgogne-Franche-Comté;CLPE71005;71;27
+CLPE72001;Sarthe Centre;72;Sarthe;52;Pays de la Loire;CLPE72001;72;52
+CLPE72002;Sarthe Nord;72;Sarthe;52;Pays de la Loire;CLPE72002;72;52
+CLPE72003;Sarthe Sud;72;Sarthe;52;Pays de la Loire;CLPE72003;72;52
+CLPE73001;Albertville;73;Savoie;84;Auvergne-Rhône-Alpes;CLPE73001;73;84
+CLPE73002;Chambéry;73;Savoie;84;Auvergne-Rhône-Alpes;CLPE73002;73;84
+CLPE73003;Saint-Jean de Maurienne;73;Savoie;84;Auvergne-Rhône-Alpes;CLPE73003;73;84
+CLPE74001;Annecy;74;Haute-Savoie;84;Auvergne-Rhône-Alpes;CLPE74001;74;84
+CLPE74002;Bonneville;74;Haute-Savoie;84;Auvergne-Rhône-Alpes;CLPE74002;74;84
+CLPE74003;Saint-Julien-en-Genevois;74;Haute-Savoie;84;Auvergne-Rhône-Alpes;CLPE74003;74;84
+CLPE74004;Thonon-les-Bains;74;Haute-Savoie;84;Auvergne-Rhône-Alpes;CLPE74004;74;84
+CLPE75001;Paris;75;Paris;11;Île-de-France;CLPE75001;75;11
+CLPE76001;Dieppe;76;Seine-Maritime;28;Normandie;CLPE76001;76;28
+CLPE76002;Le Havre;76;Seine-Maritime;28;Normandie;CLPE76002;76;28
+CLPE76003;Pays de Bray;76;Seine-Maritime;28;Normandie;CLPE76003;76;28
+CLPE76004;Rouen;76;Seine-Maritime;28;Normandie;CLPE76004;76;28
+CLPE77001;Centre Seine-et-Marne;77;Seine-et-Marne;11;Île-de-France;CLPE77001;77;11
+CLPE77002;Est Seine-et-Marne;77;Seine-et-Marne;11;Île-de-France;CLPE77002;77;11
+CLPE77003;Marne-la-Vallée;77;Seine-et-Marne;11;Île-de-France;CLPE77003;77;11
+CLPE77004;Nord-Est Seine-et-Marne;77;Seine-et-Marne;11;Île-de-France;CLPE77004;77;11
+CLPE77005;Sud Seine-et-Marne;77;Seine-et-Marne;11;Île-de-France;CLPE77005;77;11
+CLPE78001;Seine Aval;78;Yvelines;11;Île-de-France;CLPE78001;78;11
+CLPE78002;Sud-Ouest Francilien;78;Yvelines;11;Île-de-France;CLPE78002;78;11
+CLPE78003;Versailles - Saint-Quentin-en-Yvelines;78;Yvelines;11;Île-de-France;CLPE78003;78;11
+CLPE79001;Bressuire;79;Deux-Sèvres;75;Nouvelle-Aquitaine;CLPE79001;79;75
+CLPE79002;Niort;79;Deux-Sèvres;75;Nouvelle-Aquitaine;CLPE79002;79;75
+CLPE79003;Parthenay;79;Deux-Sèvres;75;Nouvelle-Aquitaine;CLPE79003;79;75
+CLPE80001;Abbeville;80;Somme;32;Hauts-de-France;CLPE80001;80;32
+CLPE80002;Amiens;80;Somme;32;Hauts-de-France;CLPE80002;80;32
+CLPE80003;Montdidier;80;Somme;32;Hauts-de-France;CLPE80003;80;32
+CLPE80004;Péronne;80;Somme;32;Hauts-de-France;CLPE80004;80;32
+CLPE81001;Tarn Nord;81;Tarn;76;Occitanie;CLPE81001;81;76
+CLPE81002;Tarn Ouest;81;Tarn;76;Occitanie;CLPE81002;81;76
+CLPE81003;Tarn Sud;81;Tarn;76;Occitanie;CLPE81003;81;76
+CLPE82001;Castelsarrasin;82;Tarn-et-Garonne;76;Occitanie;CLPE82001;82;76
+CLPE82002;Montauban;82;Tarn-et-Garonne;76;Occitanie;CLPE82002;82;76
+CLPE83001;Brignoles;83;Var;93;Provence-Alpes-Côte d'Azur;CLPE83001;83;93
+CLPE83002;Draguignan;83;Var;93;Provence-Alpes-Côte d'Azur;CLPE83002;83;93
+CLPE83003;Toulon;83;Var;93;Provence-Alpes-Côte d'Azur;CLPE83003;83;93
+CLPE84001;Comtat-Venaissin;84;Vaucluse;93;Provence-Alpes-Côte d'Azur;CLPE84001;84;93
+CLPE84002;Grand Avignon;84;Vaucluse;93;Provence-Alpes-Côte d'Azur;CLPE84002;84;93
+CLPE84003;Haut-Vaucluse;84;Vaucluse;93;Provence-Alpes-Côte d'Azur;CLPE84003;84;93
+CLPE84004;Sud-Vaucluse;84;Vaucluse;93;Provence-Alpes-Côte d'Azur;CLPE84004;84;93
+CLPE85001;Vendée Centre;85;Vendée;52;Pays de la Loire;CLPE85001;85;52
+CLPE85002;Vendée Nord;85;Vendée;52;Pays de la Loire;CLPE85002;85;52
+CLPE85003;Vendée Ouest;85;Vendée;52;Pays de la Loire;CLPE85003;85;52
+CLPE85004;Vendée Sud;85;Vendée;52;Pays de la Loire;CLPE85004;85;52
+CLPE86001;Châtellerault;86;Vienne;75;Nouvelle-Aquitaine;CLPE86001;86;75
+CLPE86002;Montmorillon;86;Vienne;75;Nouvelle-Aquitaine;CLPE86002;86;75
+CLPE86003;Poitiers;86;Vienne;75;Nouvelle-Aquitaine;CLPE86003;86;75
+CLPE87001;Bellac;87;Haute-Vienne;75;Nouvelle-Aquitaine;CLPE87001;87;75
+CLPE87002;Limoges Agglomération;87;Haute-Vienne;75;Nouvelle-Aquitaine;CLPE87002;87;75
+CLPE87003;Limoges Hors Agglomération;87;Haute-Vienne;75;Nouvelle-Aquitaine;CLPE87003;87;75
+CLPE87004;Rochechouart;87;Haute-Vienne;75;Nouvelle-Aquitaine;CLPE87004;87;75
+CLPE88001;Epinal;88;Vosges;44;Grand Est;CLPE88001;88;44
+CLPE88002;Neufchâteau;88;Vosges;44;Grand Est;CLPE88002;88;44
+CLPE88003;Remiremont;88;Vosges;44;Grand Est;CLPE88003;88;44
+CLPE88004;Saint-Dié des Vosges;88;Vosges;44;Grand Est;CLPE88004;88;44
+CLPE89001;Auxerre;89;Yonne;27;Bourgogne-Franche-Comté;CLPE89001;89;27
+CLPE89002;Avallon;89;Yonne;27;Bourgogne-Franche-Comté;CLPE89002;89;27
+CLPE89003;Sens;89;Yonne;27;Bourgogne-Franche-Comté;CLPE89003;89;27
+CLPE90001;Belfort;90;Territoire de Belfort;27;Bourgogne-Franche-Comté;CLPE90001;90;27
+CLPE91001;Seine Essonne;91;Essonne;11;Île-de-France;CLPE91001;91;11
+CLPE91002;Nord-Ouest Essonne;91;Essonne;11;Île-de-France;CLPE91002;91;11
+CLPE91003;Sud Essonne;91;Essonne;11;Île-de-France;CLPE91003;91;11
+CLPE92001;Boucle Nord de Seine;92;Hauts-de-Seine;11;Île-de-France;CLPE92001;92;11
+CLPE92002;Grand Paris Seine Ouest;92;Hauts-de-Seine;11;Île-de-France;CLPE92002;92;11
+CLPE92003;Paris Ouest la Défense;92;Hauts-de-Seine;11;Île-de-France;CLPE92003;92;11
+CLPE92004;Vallée Sud Grand Paris;92;Hauts-de-Seine;11;Île-de-France;CLPE92004;92;11
+CLPE93001;Est Ensemble;93;Seine-Saint-Denis;11;Île-de-France;CLPE93001;93;11
+CLPE93002;Grand Paris Grand Est;93;Seine-Saint-Denis;11;Île-de-France;CLPE93002;93;11
+CLPE93003;Paris Terres d'Envol;93;Seine-Saint-Denis;11;Île-de-France;CLPE93003;93;11
+CLPE93004;Plaine Commune;93;Seine-Saint-Denis;11;Île-de-France;CLPE93004;93;11
+CLPE94001;Grand Orly Seine Bièvre;94;Val-de-Marne;11;Île-de-France;CLPE94001;94;11
+CLPE94002;Grand Paris Sud-Est Avenir;94;Val-de-Marne;11;Île-de-France;CLPE94002;94;11
+CLPE94003;Paris Est Marne et Bois;94;Val-de-Marne;11;Île-de-France;CLPE94003;94;11
+CLPE95001;Cergy-Pontoise Vexin;95;Val-d'Oise;11;Île-de-France;CLPE95001;95;11
+CLPE95002;Nord Val-Doise;95;Val-d'Oise;11;Île-de-France;CLPE95002;95;11
+CLPE95003;Roissy Pays de France;95;Val-d'Oise;11;Île-de-France;CLPE95003;95;11
+CLPE95004;Centre Val-Doise;95;Val-d'Oise;11;Île-de-France;CLPE95004;95;11
+CLPE97101;Basse-Terre;971;Guadeloupe;01;Guadeloupe;CLPE97101;971;01
+CLPE97102;Grande-Terre;971;Guadeloupe;01;Guadeloupe;CLPE97102;971;01
+CLPE97103;Marie-Galante;971;Guadeloupe;01;Guadeloupe;CLPE97103;971;01
+CLPE97104;Centre Guadeloupe;971;Guadeloupe;01;Guadeloupe;CLPE97104;971;01
+CLPE97201;Centre Martinique;972;Martinique;02;Martinique;CLPE97201;972;02
+CLPE97202;Nord Martinique;972;Martinique;02;Martinique;CLPE97202;972;02
+CLPE97203;Sud Martinique;972;Martinique;02;Martinique;CLPE97203;972;02
+CLPE97301;Est Guyanais;973;Guyane;03;Guyane;CLPE97301;973;03
+CLPE97302;Guyane Centre Littoral;973;Guyane;03;Guyane;CLPE97302;973;03
+CLPE97303;Ouest Guyanais;973;Guyane;03;Guyane;CLPE97303;973;03
+CLPE97304;Savanes;973;Guyane;03;Guyane;CLPE97304;973;03
+CLPE97401;La Réunion Est;974;La Réunion;04;La Réunion;CLPE97401;974;04
+CLPE97402;La Réunion Nord;974;La Réunion;04;La Réunion;CLPE97402;974;04
+CLPE97403;La Réunion Ouest;974;La Réunion;04;La Réunion;CLPE97403;974;04
+CLPE97404;La Réunion Sud;974;La Réunion;04;La Réunion;CLPE97404;974;04
+CLPE97601;Centre-Ouest de Mayotte;976;Mayotte;06;Mayotte;CLPE97601;976;06
+CLPE97602;Dembeni - Mamoudzou;976;Mayotte;06;Mayotte;CLPE97602;976;06
+CLPE97603;Grand Nord de Mayotte;976;Mayotte;06;Mayotte;CLPE97603;976;06
+CLPE97604;Mayotte Petite-Terre;976;Mayotte;06;Mayotte;CLPE97604;976;06
+CLPE97605;Sud de Mayotte;976;Mayotte;06;Mayotte;CLPE97605;976;06
+CLPE97701;Saint-Barthélémy;977;Saint-Barthélémy;07;Collectivités d'outre-mer;CLPE97701;977;07
+CLPE97801;Saint-Martin;978;Saint-Martin;07;Collectivités d'outre-mer;CLPE97801;978;07
