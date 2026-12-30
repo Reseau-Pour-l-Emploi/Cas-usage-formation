@@ -1,4 +1,4 @@
-# Parcours Formation | Tableau de bord RPE
+# Cas d'usage formation RPE | Tableau de bord RPE
 
 Parcours guidé dans les données du tableau de bord du Réseau pour l'emploi : **« Envoyons-nous les bonnes personnes dans les bonnes formations (dispositif et métier) ? »**
 
