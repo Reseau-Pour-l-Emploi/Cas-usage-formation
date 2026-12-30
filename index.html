@@ -874,6 +874,44 @@ p.syn{margin:0;font-size:12.5px;color:var(--fg2)}
 .qct.nd .qctv .ndb{display:inline-block;margin:0 6px 2px 0}
 @media (max-width:760px){.sy.syr{flex-wrap:wrap}.sy.syr .syo{margin-left:auto}}
 @media (max-width:760px){.qsg.n2{grid-template-columns:1fr}.qta h4,.qtb h4{flex-wrap:wrap}.qta h4 small,.qtb h4 small{flex:1 1 100%;margin:0}.qsh{flex-wrap:wrap}.qsh h5{flex:1 1 70%}}
+/* fenêtre du thème : constats dépliables */
+.cit{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px 17px}
+.cib{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;line-height:1.2;padding:4px 10px;border-radius:999px;border:1px solid}
+.cib:focus-visible{outline:2px solid var(--bleu);outline-offset:2px}
+.cib .cibv{display:inline-block;font-size:10px;transition:transform .15s}
+.cib[aria-expanded="true"] .cibv{transform:rotate(180deg)}
+p.cix{margin:4px 0 6px 17px;padding:6px 10px;font-size:13.5px;line-height:1.55;color:var(--fg1);border-left:3px solid;border-radius:0}
+p.cix{border-color:#C9CDE3;background:#F7F8FC}
+/* fenêtre du thème : boutons du volet */
+.bapx{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px;padding:10px 0;border-top:1px solid #EEEBE6;border-bottom:1px solid #EEEBE6}
+.bap{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid}
+.bap small{font-weight:500;font-size:12px;opacity:1}
+.bap:focus-visible{outline:2px solid var(--bleu);outline-offset:2px}
+#bmBody .blk>.btst,#bmBody .blk>details.fold.bd{display:none}
+/* volet de droite */
+.bmodal .bmw{display:flex;align-items:flex-start;justify-content:center;gap:12px;width:100%}
+.bmodal .bmw>.mbox{transition:width .25s ease}
+.bmodal.vo .bmw>.mbox{width:min(620px,52%);flex:none}
+.bvl{position:sticky;top:0;align-self:flex-start;flex:none;width:min(580px,46%);max-height:calc(100vh - 48px);overflow:auto;background:var(--white);border-radius:var(--r-lg);box-shadow:0 20px 60px rgba(13,20,64,.35);padding:0 16px 16px;animation:bvin .22s ease}
+.bvh{position:sticky;top:0;z-index:2;background:var(--white);display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0 10px;margin-bottom:10px;border-bottom:1px solid #EEEBE6}
+.bvh b{font-size:15px;color:var(--navy)}
+.bvxm{display:none}
+#bVb details.fold{border:0;box-shadow:none;background:none;padding:0;margin:0}
+#bVb details.fold>summary{display:none}
+#bVb .in{padding:0}
+#bVb .btst{margin:0}
+@keyframes bvin{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.bvl{animation:none}.bmodal .bmw>.mbox{transition:none}}
+@media (max-width:900px){.bmodal.vo .bmw>.mbox{width:100%}.bvl{position:fixed;inset:0;width:auto;max-height:none;border-radius:0;z-index:110;padding:0 12px 16px}.bvxd{display:none}.bvxm{display:inline}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* boutons des constats et du volet : une seule couleur, état actif en indigo plein */
+.cib,.bap{color:var(--indigo);background:var(--white);border-color:#C9CDE3}
+.cib:hover,.bap:hover{background:#ECEDF7}
+.bap small{color:var(--fg2)}
+.cib[aria-expanded="true"],.bap[aria-pressed="true"]{color:var(--white);background:var(--indigo);border-color:var(--indigo)}
+.bap[aria-pressed="true"] small{color:var(--white)}
+.cib[aria-expanded="true"]:hover,.bap[aria-pressed="true"]:hover{background:var(--navy);border-color:var(--navy)}
 
 .loaderr{background:#FCEADB;color:#7A3B00;padding:12px 16px;font-size:14px}
 .modal{position:fixed;inset:0;z-index:100;background:rgba(13,20,64,.55);display:flex;align-items:flex-start;justify-content:center;padding:max(24px,env(safe-area-inset-top,0px)) 16px 24px;overflow:auto}
@@ -1171,6 +1209,7 @@ nav.steps ol{flex:1;min-width:0}
   <div id="blocks" hidden>
   <article class="blk" id="b-acc">
     <header class="bh"><span class="bn"></span><div><h3>Accès à la formation et tendance</h3><p class="bq"></p></div><span class="bst"></span></header>
+    <div class="bapx"></div>
     <div class="bc"></div>
     <div class="btst"></div>
     <details class="fold bd"><summary><svg class="fchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg><div><h3>Graphiques et tableaux</h3><small>Accès à la formation, formations suivies, évolution sur deux ans</small></div><span class="hint"><span class="o">Afficher</span><span class="c">Masquer</span></span></summary><div class="in">
@@ -1194,6 +1233,7 @@ nav.steps ol{flex:1;min-width:0}
   </article>
   <article class="blk" id="b-disp">
     <header class="bh"><span class="bn"></span><div><h3>Formations mobilisées</h3><p class="bq"></p></div><span class="bst"></span></header>
+    <div class="bapx"></div>
     <div class="bc"></div>
     <div class="btst"></div>
     <details class="fold bd"><summary><svg class="fchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg><div><h3>Graphiques et tableaux</h3><small>Part, résultats et publics de chaque dispositif</small></div><span class="hint"><span class="o">Afficher</span><span class="c">Masquer</span></span></summary><div class="in">
@@ -1204,6 +1244,7 @@ nav.steps ol{flex:1;min-width:0}
   </article>
   <article class="blk" id="b-dur">
     <header class="bh"><span class="bn"></span><div><h3>Rapidité et durabilité de l'emploi</h3><p class="bq"></p></div><span class="bst"></span></header>
+    <div class="bapx"></div>
     <div class="bc"></div>
     <div class="btst"></div>
     <details class="fold bd"><summary><svg class="fchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg><div><h3>Graphiques et tableaux</h3><small>Accès à l'emploi à 1, 3 et 6 mois, présence en emploi 6 mois après</small></div><span class="hint"><span class="o">Afficher</span><span class="c">Masquer</span></span></summary><div class="in">
@@ -1214,11 +1255,12 @@ nav.steps ol{flex:1;min-width:0}
   </article>
   <article class="blk" id="b-pub">
     <header class="bh"><span class="bn"></span><div><h3>Publics formés</h3><p class="bq"></p></div><span class="bst"></span></header>
+    <div class="bapx"></div>
     <div class="bc"></div>
     <div class="btst"></div>
     <details class="fold bd"><summary><svg class="fchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg><div><h3>Graphiques et tableaux</h3><small>Place de chaque public, apport de la formation, publics prioritaires par dispositif</small></div><span class="hint"><span class="o">Afficher</span><span class="c">Masquer</span></span></summary><div class="in">
 <div class="per" data-mix="1" data-p="sortants,demande,acces_de"></div>
-<div class="tbl"><table id="t-pub"><thead><tr><th>Public</th><th class="r">Part<br><small>inscrits / formés</small></th><th class="r">Accès à l\'emploi dans les 6 mois<br><small>inscrits / formés</small></th><th class="r">Apport</th><th class="r">En emploi 6 mois après<br><small>inscrits / formés</small></th><th>Repère</th></tr></thead><tbody></tbody></table></div><div class="help"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><div><b>Comment lire.</b> L'« apport » compare l'accès à l'emploi des personnes formées à celui de l'ensemble des inscrits du même public. Le repère <span class="tag2 dev">À développer</span> signale un public moins présent parmi les formés que parmi les inscrits, alors que la formation lui apporte beaucoup. Le repère <span class="tag2 q">À interroger</span> signale l'inverse. « Inscrits » : l'ensemble des demandeurs d'emploi inscrits de ce public ; « formés » : les personnes de ce public sorties de formation. Attention : ce n'est pas une mesure scientifique de l'effet de la formation.</div></div>
+<div class="tbl"><table id="t-pub"><thead><tr><th>Public</th><th class="r">Part<br><small>inscrits / formés</small></th><th class="r">Accès à l'emploi dans les 6 mois<br><small>inscrits / formés</small></th><th class="r">Apport</th><th class="r">En emploi 6 mois après<br><small>inscrits / formés</small></th><th>Repère</th></tr></thead><tbody></tbody></table></div><div class="help"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><div><b>Comment lire.</b> L'« apport » compare l'accès à l'emploi des personnes formées à celui de l'ensemble des inscrits du même public. Le repère <span class="tag2 dev">À développer</span> signale un public moins présent parmi les formés que parmi les inscrits, alors que la formation lui apporte beaucoup. Le repère <span class="tag2 q">À interroger</span> signale l'inverse. « Inscrits » : l'ensemble des demandeurs d'emploi inscrits de ce public ; « formés » : les personnes de ce public sorties de formation. Attention : ce n'est pas une mesure scientifique de l'effet de la formation.</div></div>
 <h4 class="dh">Publics prioritaires par formation</h4>
 <div class="tbl"><table id="t-ppd"><thead><tr><th>Dispositif</th><th class="r">Personnes formées</th><th class="r">Publics prioritaires<br><small>territoire / proches</small></th><th class="r">Écart</th></tr></thead><tbody></tbody></table></div>
 </div></details>
@@ -1226,6 +1268,7 @@ nav.steps ol{flex:1;min-width:0}
   </article>
   <article class="blk" id="b-met">
     <header class="bh"><span class="bn"></span><div><h3>Métiers préparés et offres d'emploi</h3><p class="bq"></p></div><span class="bst"></span></header>
+    <div class="bapx"></div>
     <div class="bc"></div>
     <div class="btst"></div>
     <details class="fold bd"><summary><svg class="fchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg><div><h3>Graphiques et tableaux</h3><small>Métiers en tension, répartition des formations et des offres, détail par métier</small></div><span class="hint"><span class="o">Afficher</span><span class="c">Masquer</span></span></summary><div class="in">
@@ -1244,6 +1287,7 @@ nav.steps ol{flex:1;min-width:0}
   </article>
   <article class="blk" id="b-qual">
     <header class="bh"><span class="bn"></span><div><h3>Qualité des parcours de formation</h3><p class="bq"></p></div><span class="bst"></span></header>
+    <div class="bapx"></div>
     <div class="bc"></div>
     <div class="btst"></div>
     <details class="fold bd"><summary><svg class="fchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg><div><h3>Graphiques et tableaux</h3><small>Remise à niveau, résultats par domaine en tension</small></div><span class="hint"><span class="o">Afficher</span><span class="c">Masquer</span></span></summary><div class="in">
@@ -1485,9 +1529,15 @@ nav.steps ol{flex:1;min-width:0}
   </div>
 </div>
 <div class="modal bmodal" id="bModal" hidden>
-  <div class="mbox" role="dialog" aria-modal="true" aria-label="Détail du thème">
+  <div class="bmw" role="dialog" aria-modal="true" aria-label="Détail du thème">
+  <div class="mbox">
     <div class="mhd bmhd"><span class="bmpos" id="bmPos"></span><div class="bmnav"><button type="button" class="mclose" id="bmPrev">←<span class="bml"> Précédent</span></button><button type="button" class="mclose" id="bmNext"><span class="bml">Suivant </span>→</button><button type="button" class="mclose" id="bmClose" aria-label="Fermer le thème">Fermer</button></div></div>
     <div id="bmBody"></div>
+  </div>
+  <aside class="bvl" id="bVl" hidden aria-labelledby="bVt">
+    <div class="bvh"><b id="bVt"></b><button type="button" class="mclose" id="bVx"><span class="bvxd" aria-hidden="true">Rabattre ✕</span><span class="bvxm" aria-hidden="true">← Retour au thème</span><span class="sr-only">Rabattre le volet</span></button></div>
+    <div id="bVb"></div>
+  </aside>
   </div>
 </div>
 <div class="modal" id="recap-modal" hidden>
@@ -2144,24 +2194,52 @@ function APP() {
   /* ---------- Fenetre d'un theme ---------- */
   var BCUR = null, BRET = null;
   function blkOrder() { return Array.prototype.map.call(document.querySelectorAll('#chG .sy'), function (a) { return a.getAttribute('data-go'); }); }
+  // volet de droite : tests, graphiques et tableaux, pistes d'action
+  var BV = null, BVK = {tests:{s:'.btst', t:'Les tests du thème'}, graph:{s:'details.fold.bd:not(.bp):not(.btf)', t:'Graphiques et tableaux'}, pistes:{s:'details.fold.bp', t:'Pistes d\'action'}};
+  function bvRestore() {
+    if (!BV) return; var x = BV; BV = null;
+    if (x.p) x.p.insertBefore(x.n, x.s && x.s.parentNode === x.p ? x.s : null);
+  }
+  function bvPress(k) { if (BCUR) Array.prototype.forEach.call(BCUR.querySelectorAll('.bap'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-vp') === k ? 'true' : 'false'); }); }
+  function bvClose(focus) {
+    var k = BV ? BV.k : null; bvRestore(); var m = $('bModal'), v = $('bVl'); if (!m || !v) return;
+    m.classList.remove('vo'); v.hidden = true; bvPress(null);
+    if (focus && k && BCUR) { var b = BCUR.querySelector('.bap[data-vp="' + k + '"]'); if (b) b.focus(); }
+  }
+  function bvOpen(k, toggle) {
+    if (!BCUR || !BVK[k]) return;
+    if (toggle && BV && BV.k === k) { bvClose(true); return; }
+    bvRestore();
+    var n = BCUR.querySelector(BVK[k].s); if (!n) return;
+    BV = {k:k, n:n, p:n.parentNode, s:n.nextSibling};
+    var bd = $('bVb'); bd.appendChild(n);
+    Array.prototype.forEach.call([n].concat(Array.prototype.slice.call(n.querySelectorAll('details.fold'))), function (d) { if (d.tagName === 'DETAILS') d.open = true; });
+    $('bVt').textContent = BVK[k].t + ' : ' + BCUR.querySelector('h3').textContent;
+    var v = $('bVl'); v.hidden = false; v.scrollTop = 0; $('bModal').classList.add('vo'); bvPress(k);
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('#bModal .bap') : null; if (b) { e.preventDefault(); bvOpen(b.getAttribute('data-vp'), true); return; }
+    if (e.target.closest && e.target.closest('#bVx')) { e.preventDefault(); bvClose(true); }
+  });
   function openBlk(id, pistes, src) {
     var el = $(id), m = $('bModal'); if (!el || !m) return;
+    var keep = BV ? BV.k : null; bvRestore();
     if (BCUR && BCUR !== el) $('blocks').appendChild(BCUR);
     $('bmBody').appendChild(el); BCUR = el;
-    if (pistes) { var d = el.querySelector('details.bp'); if (d) d.open = true; }
     var ord = blkOrder(), i = ord.indexOf(id), tt = function (k) { var x = $(ord[k]); return x ? x.querySelector('h3').textContent : ''; };
     $('bmPos').textContent = 'Thème ' + (i + 1) + ' sur ' + ord.length;
-    m.querySelector('.mbox').setAttribute('aria-label', 'Thème ' + (i + 1) + ' : ' + el.querySelector('h3').textContent);
+    m.querySelector('[role="dialog"]').setAttribute('aria-label', 'Thème ' + (i + 1) + ' : ' + el.querySelector('h3').textContent);
     var bp = $('bmPrev'), bn = $('bmNext');
     bp.disabled = i <= 0; bp.setAttribute('aria-label', i > 0 ? 'Thème précédent : ' + tt(i - 1) : 'Pas de thème précédent');
     bn.disabled = i < 0 || i >= ord.length - 1; bn.setAttribute('aria-label', i < ord.length - 1 ? 'Thème suivant : ' + tt(i + 1) : 'Pas de thème suivant');
     if (m.hidden) { BRET = src ? (src.classList.contains('sy') ? src.querySelector('.syo') : src) : document.activeElement; m.hidden = false; document.body.classList.add('mopen'); }
     m.scrollTop = 0;
+    if (pistes) bvOpen('pistes'); else if (keep) bvOpen(keep); else bvClose();
     $('bmClose').focus();
   }
   function closeBlk() {
     var m = $('bModal'); if (!m || m.hidden) return;
-    m.hidden = true; document.body.classList.remove('mopen');
+    bvClose(); m.hidden = true; document.body.classList.remove('mopen');
     if (BCUR) { $('blocks').appendChild(BCUR); BCUR = null; }
     if (BRET && BRET.focus && document.body.contains(BRET)) BRET.focus();
   }
@@ -2178,11 +2256,23 @@ function APP() {
     }, true);
     document.addEventListener('keydown', function (e) {
       if (m.hidden) return;
-      if (e.key === 'Escape') { closeBlk(); return; }
+      if (e.key === 'Escape') { if (BV) { bvClose(true); return; } closeBlk(); return; }
       if (e.key === 'Tab') { var fc = Array.prototype.filter.call(m.querySelectorAll('button:not([disabled]), a[href], summary, input, select, textarea'), function (x) { return x.offsetParent !== null; }), a = fc[0], z = fc[fc.length - 1]; if (!a) return; if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); } }
     });
   })();
   function plw(k) { var x = PLAB[k] || k; return x.charAt(0).toLowerCase() + x.slice(1); }
+  // constat : « Ce que cela signifie », « Recommandation », « À se demander ensemble » dépliables
+  var CIT = [{k:'s', e:'💡', l:'Ce que cela signifie', f:function (x) { return (x.sens || '').trim(); }}, {k:'r', e:'🎯', l:'Recommandation', f:function (x) { return x.reco || ''; }}, {k:'q', e:'💬', l:'À se demander ensemble', f:function (x) { return x.qa || ''; }}];
+  function ciTog(id, x) {
+    var b = '', p = '';
+    CIT.forEach(function (c) { var v = c.f(x); if (!v) return; var pid = 'cx-' + id + '-' + c.k; b += '<button type="button" class="cib ' + c.k + '" aria-expanded="false" aria-controls="' + pid + '"><span aria-hidden="true">' + c.e + '</span>' + c.l + '<span class="cibv" aria-hidden="true">▾</span></button>'; p += '<p class="cix ' + c.k + '" id="' + pid + '" hidden>' + v + '</p>'; });
+    return b ? '<div class="cit">' + b + '</div>' + p : '';
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('button.cib') : null; if (!b) return;
+    var p = $(b.getAttribute('aria-controls')), o = b.getAttribute('aria-expanded') === 'true'; if (!p) return;
+    b.setAttribute('aria-expanded', o ? 'false' : 'true'); p.hidden = o;
+  });
   function sensP(x) { var v = (x.sens || '').trim(); return v ? '<p class="sens"><b>Ce que cela signifie :</b> ' + v + '</p>' : ''; }
   function renderPre(A) {
     closeBlk(); closePop();
@@ -2215,8 +2305,12 @@ function APP() {
       el.querySelector('.bn').innerHTML = ico(o.b.id, 18);
       el.querySelector('.bq').textContent = o.b.q;
       var st = el.querySelector('.bst'); st.className = 'bst ' + o.k; st.textContent = KLAB[o.k];
-      var bch = o.its.length ? o.its.map(function (x) { return '<div class="ci ' + x.k + '"><p><span class="cdot ' + x.k + '" title="' + KLAB[x.k] + '"></span>' + x.txt + '</p>' + sensP(x) + (x.reco ? '<p class="reco"><b>Recommandation :</b> ' + x.reco + '</p>' : '') + (x.qa ? '<p class="qa"><b>À se demander ensemble :</b> ' + x.qa + '</p>' : '') + '</div>'; }).join('') : '<div class="ci n"><p><span class="cdot n"></span>Pas d\'écart marqué avec les territoires proches sur ce thème : voir les graphiques et tableaux.</p></div>';
+      var bch = o.its.length ? o.its.map(function (x, j) { return '<div class="ci ' + x.k + '"><p><span class="cdot ' + x.k + '" title="' + KLAB[x.k] + '"></span>' + x.txt + '</p>' + ciTog(o.b.id + '-' + j, x) + '</div>'; }).join('') : '<div class="ci n"><p><span class="cdot n"></span>Pas d\'écart marqué avec les territoires proches sur ce thème : voir les graphiques et tableaux.</p></div>';
       el.querySelector('.bc').innerHTML = bch;
+      var bx = el.querySelector('.bapx');
+      if (bx) bx.innerHTML = '<button type="button" class="bap t" data-vp="tests" aria-pressed="false"><span aria-hidden="true">🧪</span>Les tests du thème<small>' + TESTS[o.b.id].filter(function (x) { return p.items.some(function (y) { return y.th === x.th && y.k === 'a'; }); }).length + '/' + TESTS[o.b.id].length + ' positifs</small></button>' +
+        '<button type="button" class="bap g" data-vp="graph" aria-pressed="false"><span aria-hidden="true">📊</span>Graphiques et tableaux</button>' +
+        '<button type="button" class="bap p" data-vp="pistes" aria-pressed="false"><span aria-hidden="true">🛠️</span>Pistes d\'action<small>effet <b class="bpe" data-b="' + o.b.id + '"></b></small></button>';
       var bt = el.querySelector('.btst'), nh = TESTS[o.b.id].filter(function (x) { return p.items.some(function (y) { return y.th === x.th && y.k === 'a'; }); }).length;
       if (bt) bt.innerHTML = '<details class="fold bd btf"><summary>' + LGCHEV.replace('lgv', 'fchev') + '<div><h3>Les tests du thème</h3><small>' + nh + ' positif' + (nh > 1 ? 's' : '') + ' sur ' + TESTS[o.b.id].length + ' ; chaque test positif suggère des pistes</small></div><span class="hint"><span class="o">Afficher</span><span class="c">Masquer</span></span></summary><div class="in">' + lookVs(o.b.look, o.b.vs) + themeTests(o.b.id, p) + '</div></details>';
       var ids = BLEV[o.b.id].slice().sort(function (a, b) { return (p.lev[b] ? 1 : 0) - (p.lev[a] ? 1 : 0); });
