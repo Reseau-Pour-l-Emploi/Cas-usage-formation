@@ -1040,15 +1040,33 @@ a.ptag:hover{background:#DDE0F3}
 .m2nr{margin-top:10px;font-size:13px;color:var(--fg2)}
 .m2nr small{color:var(--fg3);margin-right:6px}
 .m2nr .chip2{display:inline-block;font-weight:500;background:var(--white);border:1px dashed #B9BED6;border-radius:999px;padding:3px 10px;margin:4px 6px 0 0;color:var(--fg3)}
-#pop-lev .blv{border:0;padding:0;margin:0}
-.levq{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:14px 0 0;padding:9px 12px;border-radius:10px;background:#F4F5FA;font-size:13px}
-.levq span{color:var(--fg3)}
-.levq b{font-size:14px;color:var(--navy)}
-.levq small{flex-basis:100%;color:var(--fg3)}
-.levq.q-qr{background:#E3F4E9}.levq.q-ps{background:#E3E5F1}.levq.q-df{background:#F5F2EE}.levq.q-ap{background:#FFF4D6}
-.levd{margin:10px 0 0;font-size:13px;line-height:1.5;color:var(--fg2)}
+#pop-lev .blv{display:block;border:0;padding:0;margin:0}
+#pop-lev .blv-h>b:first-child{font-size:16.5px;line-height:1.35;margin-right:4px}
+#pop-lev .blv-h .prebadge,#pop-lev .blv-h .ftag{margin:0 6px 0 0;vertical-align:2px}
+#pop-lev .blv-h small{font-size:13px;margin-top:6px}
+#pop-lev .blv-h small.cav{font-size:12.5px;margin-top:4px}
+#pop-lev .blv-s{margin-top:16px;padding-top:14px;border-top:1px solid var(--border)}
+#pop-lev .blv .segrow{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+#pop-lev .blv .segrow>span{flex:none;width:84px;font-size:13px;color:var(--fg2)}
+#pop-lev .blv .segd{flex:1 1 auto;width:auto;max-width:540px}
+#pop-lev .blv .segd button{flex:1 1 0;min-width:0;padding:7px 4px;font-size:12.5px}
+#pop-lev .blv-e{display:none}
+.levq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0 0}
+.levk{display:flex;flex-direction:column;gap:2px;padding:9px 12px;border-radius:10px;background:#F4F5FA;min-width:0}
+.levk span{font-size:12px;color:var(--fg3)}
+.levk b{font-size:17px;color:var(--navy)}
+.levk.q-qr{background:#E3F4E9}.levk.q-ps{background:#E3E5F1}.levk.q-df{background:#F5F2EE}.levk.q-ap{background:#FFF4D6}.levk.q-nr{background:#fff;border:1px dashed #B9BED6}
+.levq>small{grid-column:1/-1;font-size:12.5px;color:var(--fg3)}
+.levw{margin:10px 0 0;font-size:12.5px;line-height:1.55;color:var(--fg2)}
+.levw>b{display:block;font-size:12.5px;color:var(--fg1);margin-bottom:2px}
+.levw small{font-size:inherit}
+.levx{margin-top:14px;padding-top:12px;border-top:1px solid var(--border)}
+.levd{margin:0;font-size:13px;line-height:1.5;color:var(--fg2)}
 .levt{margin:10px 0 0;font-size:13px;color:var(--fg2);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
-#pop-lev .lgd{margin-top:12px}
+.levt .tch{margin:0}
+.levf{margin:12px 0 0;font-size:12px;color:var(--fg3)}
+@container (max-width:520px){#pop-lev .blv .segrow{display:block}#pop-lev .blv .segrow>span{display:block;width:auto;margin-bottom:4px}#pop-lev .blv .segd{max-width:none}#pop-lev .blv .segd button{font-size:11.5px;padding:7px 2px}}
+@container (max-width:380px){.levq{grid-template-columns:1fr}}
 
 .loaderr{background:#FCEADB;color:#7A3B00;padding:12px 16px;font-size:14px}
 .modal{position:fixed;inset:0;z-index:100;background:rgba(13,20,64,.55);display:flex;align-items:flex-start;justify-content:center;padding:max(24px,env(safe-area-inset-top,0px)) 16px 24px;overflow:auto}
@@ -3691,18 +3709,23 @@ function APP() {
   function m2Chip(A, l) { return '<button type="button" class="chip2 m2go' + (A.LD && A.LD[l.id] && A.LD[l.id].k === 'sig' ? ' sig' : '') + '" data-lev="' + l.id + '" title="Régler cette piste">' + l.h + '</button>'; }
   function levPopSync() {
     var n = $('pop-lev'), id = n && !n.hidden ? n.getAttribute('data-lev') : ''; if (!id) return;
-    var k = M2Q[id] || 'nr', q = $('levQ');
-    if (q) { q.className = 'levq q-' + k; q.innerHTML = '<span>Place dans la matrice</span><b>' + M2L[k] + '</b>' + (k === 'nr' ? '<small>Objectif égal au niveau actuel : la piste ne compte pas dans le total.</small>' : ''); }
+    var k = M2Q[id] || 'nr', q = $('levQ'), es = $('e-' + id), ws = $('w-' + id), w = $('levW');
+    var et = es ? es.textContent : '', m = /^([+-]?\d+) pers\.$/.exec(et);
+    var ev = k === 'nr' ? 'Non retenue' : m ? m[1] + (Math.abs(+m[1]) > 1 ? ' personnes' : ' personne') : et;
+    if (q) q.innerHTML = '<div class="levk"><span>Effet estimé sur 12 mois</span><b>' + esc(ev) + '</b></div><div class="levk q-' + k + '"><span>Place dans la matrice</span><b>' + (k === 'nr' ? 'Hors matrice' : M2L[k]) + '</b></div>' +
+      (k === 'nr' ? '<small>Objectif égal au niveau actuel : la piste ne compte pas dans le total. Choisissez un objectif plus élevé pour la retenir.</small>' : '');
+    if (w) { var wh = ws ? ws.innerHTML.replace(/<br\s*\/?>/gi, '').trim() : ''; w.hidden = !wh || k === 'nr'; w.innerHTML = wh ? '<b>Méthode de calcul</b>' + wh : ''; }
     if (typeof XP !== 'undefined' && XP && XP.n === n) XP.r = document.querySelector('#m2 [data-lev="' + id + '"], #m2nr [data-lev="' + id + '"]') || $('m2');
   }
   function openLev(id, src) {
     var l = levById(id), n = $('pop-lev'); if (!l || !n || !CUR) return;
     var th = Object.keys(BLEV).filter(function (b) { return BLEV[b].indexOf(id) >= 0; }), ld = CUR.LD ? CUR.LD[id] : null;
     n.setAttribute('data-lev', id);
-    n.innerHTML = levRow(l, !!(PRE.lev && PRE.lev[id])) + '<p id="levQ" class="levq"></p>' +
-      (ld ? '<p class="levd"><span class="ldb ' + ld.k + '">' + LDL[ld.k] + '</span> ' + ld.txt + '</p>' : '') +
-      (th.length ? '<p class="levt">' + (th.length > 1 ? 'Thèmes d\'où vient la piste' : 'Thème d\'où vient la piste') + ' : ' + th.map(function (b) { return thChip(b, ' data-open'); }).join(' ') + '</p>' : '') +
-      '<p class="lgd">Le réglage vaut partout : thème, matrice, total et récapitulatif exportable.</p>';
+    n.innerHTML = levRow(l, !!(PRE.lev && PRE.lev[id])) + '<div id="levQ" class="levq"></div><p id="levW" class="levw" hidden></p>' +
+      '<div class="levx">' + (ld ? '<p class="levd"><span class="ldb ' + ld.k + '">' + LDL[ld.k] + '</span> ' + ld.txt + '</p>' : '') +
+      (th.length ? '<p class="levt"><span>' + (th.length > 1 ? 'Thèmes d\'où vient la piste' : 'Thème d\'où vient la piste') + ' :</span> ' + th.map(function (b) { return thChip(b, ' data-open'); }).join(' ') + '</p>' : '') +
+      '<p class="levf">Le réglage vaut partout : thème, matrice, total et récapitulatif exportable.</p></div>';
+    var c = n.querySelector('.blv-h .cavi'); if (c) { var cv = document.createElement('small'); cv.className = 'cav'; cv.textContent = c.getAttribute('title'); c.parentNode.replaceChild(cv, c); }
     openPop('pop-lev', 'Régler la piste', src);
     updBlv(); levPopSync();
   }
