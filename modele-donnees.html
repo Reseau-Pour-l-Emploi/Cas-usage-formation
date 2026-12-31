@@ -76,38 +76,38 @@ h1{font-size:26px;margin:0}h2{font-size:19px;margin:0 0 6px}h3{font-size:15.5px;
     <h2>L'organisation du dépôt</h2>
     <p class="sub">La page lit les fichiers avec des adresses relatives : tout reste dans le même dépôt, sans serveur ni base hébergée</p>
 <pre class="tree">parcours-formation/
-├── index.html                       page (diagnostic en 4 étapes)
-├── data/
-│   ├── meta.json                    date de mise à jour, périodes, lien du TdB RPE
-│   ├── ref/
-│   │   ├── territoires.csv          référentiel CLPE, codes du TdB RPE
-│   │   ├── proches.csv              CLPE proches (proximité statistique)
-│   │   ├── metiers.csv              ROME, domaine, tension, lien formation - métier
-│   │   ├── problematiques.csv       liste des problématiques mesurables
-│   │   ├── leviers.csv              paramètres des pistes
-│   │   ├── liens_tdb.csv            pages du TdB RPE citées
-│   │   ├── tensions_dares.csv       tensions Dares par métier
-│   │   ├── passage_rome_fap.csv     métiers ROME vers familles Dares
-│   │   ├── reperes_dispositifs.csv  repères d'impact et de coût
-│   │   ├── publications.csv         publications de référence
-│   │   ├── reperes_themes.csv       repères nationaux par thème
-│   │   └── evaluations*.csv         études nationales (facultatif)
-│   └── faits/
-│       ├── sortants_mois.csv        25 à 27 mois (24 mesurés à 6 mois + 1 à 3 récents)
-│       ├── sortants_public.csv      12 mois
-│       ├── inscrits_public.csv      12 mois
-│       ├── formation_metier.csv     12 mois
-│       ├── sortants_organisme.csv   12 mois
-│       ├── offres_metier.csv        12 mois
-│       ├── demande_offres_mois.csv  24 mois par série
-│       └── problematiques.csv       12 mois
-├── production/
-│   ├── gabarits/                    en-têtes des fichiers à produire et modèle de meta.json
-│   └── referentiel/territoires.csv  référentiel réel des 363 CLPE, codes du TdB RPE
-├── modele-donnees.html              cette page
-├── README.md
-└── scripts/
-    └── controle.py                  contrôles avant publication</pre>
+&#9500;&#9472;&#9472; index.html                       page (diagnostic en 4 étapes)
+&#9500;&#9472;&#9472; data/
+&#9474;   &#9500;&#9472;&#9472; meta.json                    date de mise à jour, périodes, lien du TdB RPE
+&#9474;   &#9500;&#9472;&#9472; ref/
+&#9474;   &#9474;   &#9500;&#9472;&#9472; territoires.csv          référentiel CLPE, codes du TdB RPE
+&#9474;   &#9474;   &#9500;&#9472;&#9472; proches.csv              CLPE proches (proximité statistique)
+&#9474;   &#9474;   &#9500;&#9472;&#9472; metiers.csv              ROME, domaine, tension, lien formation - métier
+&#9474;   &#9474;   &#9500;&#9472;&#9472; problematiques.csv       liste des problématiques mesurables
+&#9474;   &#9474;   &#9500;&#9472;&#9472; leviers.csv              paramètres des pistes
+&#9474;   &#9474;   &#9500;&#9472;&#9472; liens_tdb.csv            pages du TdB RPE citées
+&#9474;   &#9474;   &#9500;&#9472;&#9472; tensions_dares.csv       tensions Dares par métier
+&#9474;   &#9474;   &#9500;&#9472;&#9472; passage_rome_fap.csv     métiers ROME vers familles Dares
+&#9474;   &#9474;   &#9500;&#9472;&#9472; reperes_dispositifs.csv  repères d'impact et de coût
+&#9474;   &#9474;   &#9500;&#9472;&#9472; publications.csv         publications de référence
+&#9474;   &#9474;   &#9500;&#9472;&#9472; reperes_themes.csv       repères nationaux par thème
+&#9474;   &#9474;   &#9492;&#9472;&#9472; evaluations*.csv         études nationales (facultatif)
+&#9474;   &#9492;&#9472;&#9472; faits/
+&#9474;       &#9500;&#9472;&#9472; sortants_mois.csv        25 à 27 mois (24 mesurés à 6 mois + 1 à 3 récents)
+&#9474;       &#9500;&#9472;&#9472; sortants_public.csv      12 mois
+&#9474;       &#9500;&#9472;&#9472; inscrits_public.csv      12 mois
+&#9474;       &#9500;&#9472;&#9472; formation_metier.csv     12 mois
+&#9474;       &#9500;&#9472;&#9472; sortants_organisme.csv   12 mois
+&#9474;       &#9500;&#9472;&#9472; offres_metier.csv        12 mois
+&#9474;       &#9500;&#9472;&#9472; demande_offres_mois.csv  24 mois par série
+&#9474;       &#9492;&#9472;&#9472; problematiques.csv       12 mois
+&#9500;&#9472;&#9472; production/
+&#9474;   &#9500;&#9472;&#9472; gabarits/                    en-têtes des fichiers à produire et modèle de meta.json
+&#9474;   &#9492;&#9472;&#9472; referentiel/territoires.csv  référentiel réel des 363 CLPE, codes du TdB RPE
+&#9500;&#9472;&#9472; modele-donnees.html              cette page
+&#9500;&#9472;&#9472; README.md
+&#9492;&#9472;&#9472; scripts/
+    &#9492;&#9472;&#9472; controle.py                  contrôles avant publication</pre>
   </div>
 
 
@@ -335,7 +335,7 @@ h1{font-size:26px;margin:0}h2{font-size:19px;margin:0 0 6px}h3{font-size:15.5px;
           <tr><td>territoire</td><td>texte</td><td>departement</td><td>Niveau du filtre territoire posé par le lien : territoire (celui consulté), departement (département du CLPE), region, aucun</td></tr>
           <tr><td>filtres</td><td>texte</td><td>C_LBLTYPEFORMATIONNIV2=POEI</td><td>Filtres ajoutés à l'adresse, au format DIMENSION=valeur, séparés par &amp;</td></tr>
           <tr><td>reglage</td><td>texte</td><td>Vue « Cumul »</td><td>Ce qui reste à régler à la main dans la page (bascules Accès / Présence, Cumul / Mensuel, tableau personnalisé)</td></tr>
-          <tr><td>lecture</td><td>texte</td><td>Comparer {territoire} à {proches}…</td><td>Comment analyser le résultat ; {territoire} et {proches} sont remplacés par les noms</td></tr>
+          <tr><td>lecture</td><td>texte</td><td>Comparer {territoire} à {proches}&hellip;</td><td>Comment analyser le résultat ; {territoire} et {proches} sont remplacés par les noms</td></tr>
         </tbody></table></div>
 
       <div class="file" style="--c:#2E8B57"><div class="hd"><code>ref/tensions_dares.csv</code><span class="tag t-ref">Référentiel</span><span>1 ligne par famille professionnelle (et département) (facultatif)</span></div><div class="use">Thème « Métiers et offres » : métiers en tension par lien formation-emploi (Dares, <a href="https://dares.travail-emploi.gouv.fr/publication/les-tensions-sur-le-marche-du-travail-en-2025" target="_blank" rel="noopener">Les tensions sur le marché du travail en 2025</a>)</div>
@@ -362,7 +362,7 @@ h1{font-size:26px;margin:0}h2{font-size:19px;margin:0 0 6px}h3{font-size:15.5px;
           <tr><td>dispositif</td><td>texte</td><td>POEI (formation avant embauche)</td><td></td></tr>
           <tr><td>impact</td><td>texte</td><td>20 à 30 points</td><td>Points d'accès à l'emploi dus au dispositif, à profil comparable</td></tr>
           <tr><td>horizon</td><td>texte</td><td>à 12 mois</td><td></td></tr>
-          <tr><td>cout</td><td>texte</td><td>4 000 à 5 000 €</td><td>Coût par bénéficiaire ; vide = non disponible</td></tr>
+          <tr><td>cout</td><td>texte</td><td>4 000 à 5 000 &euro;</td><td>Coût par bénéficiaire ; vide = non disponible</td></tr>
           <tr><td>source / url</td><td>texte</td><td>Dares, février 2022</td><td>Source obligatoire ; lien facultatif, de préférence vers l'archive de la BNSP (bnsp.insee.fr) quand la publication y figure</td></tr>
           <tr><td>note</td><td>texte</td><td></td><td>Limite ou précision affichée</td></tr>
         </tbody></table></div>
@@ -460,7 +460,7 @@ h1{font-size:26px;margin:0}h2{font-size:19px;margin:0 0 6px}h3{font-size:15.5px;
       <tr><td>abandons et organismes</td><td><code>sortants_organisme</code>, <code>ref/metiers</code></td><td>Taux d'abandon = nb_abandons / nb_sortants ; attendu d'un organisme = taux du territoire dans chaque domaine × sortants de l'organisme</td></tr>
       <tr><td>comparer les territoires</td><td>toutes les tables ci-dessus</td><td>Diagnostic de chaque CLPE du périmètre ; parts de l'écart = formations mobilisées, publics formés, écart qui reste, chacune retenue si elle retire au moins 1 point (un territoire peut en cumuler plusieurs) ; conjoncture signalée à part</td></tr>
       <tr><td>accès à la formation par public</td><td><code>inscrits_public</code> (nb_entres_formation_6m), <code>proches</code></td><td>Somme des entrés en formation dans les 6 mois / somme des inscrits, par public, comparée aux territoires proches ; écart relatif d'au moins 15 % sur un public d'au moins 100 inscrits</td></tr>
-      <tr><td>métiers en tension (Dares)</td><td><code>formation_metier</code>, <code>ref/passage_rome_fap</code>, <code>ref/tensions_dares</code></td><td>Part des formés (hors remise à niveau) sur un métier de tension ≥ 4 et lien formation-emploi ≥ 4 ; tension du département si fournie, sinon nationale ; écart d'au moins 3 points avec les territoires proches</td></tr>
+      <tr><td>métiers en tension (Dares)</td><td><code>formation_metier</code>, <code>ref/passage_rome_fap</code>, <code>ref/tensions_dares</code></td><td>Part des formés (hors remise à niveau) sur un métier de tension &ge; 4 et lien formation-emploi &ge; 4 ; tension du département si fournie, sinon nationale ; écart d'au moins 3 points avec les territoires proches</td></tr>
       <tr><td>liens et repères</td><td><code>ref/liens_tdb</code>, <code>ref/reperes_dispositifs</code>, <code>meta.json</code></td><td>Adresse = <code>tdb_rpe.url</code> + <code>defaultPage</code> + territoire (codes <code>code_tdb_*</code>, si <code>filtre_territoire</code>) + <code>filtres</code> ; réglage et lecture affichés sous chaque lien</td></tr>
       <tr><td>Agir : simulateur et matrice</td><td><code>ref/leviers</code> + toutes les tables ci-dessus</td><td>Effet = (niveau visé - niveau actuel) / 4 × effet_max × population de base</td></tr>
     </tbody></table></div>
