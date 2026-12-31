@@ -89,6 +89,8 @@ h1{font-size:26px;margin:0}h2{font-size:19px;margin:0 0 6px}h3{font-size:15.5px;
 │   │   ├── tensions_dares.csv       tensions Dares par métier
 │   │   ├── passage_rome_fap.csv     métiers ROME vers familles Dares
 │   │   ├── reperes_dispositifs.csv  repères d'impact et de coût
+│   │   ├── publications.csv         publications de référence
+│   │   ├── reperes_themes.csv       repères nationaux par thème
 │   │   └── evaluations*.csv         études nationales (facultatif)
 │   └── faits/
 │       ├── sortants_mois.csv        25 à 27 mois (24 mesurés à 6 mois + 1 à 3 récents)
@@ -126,7 +128,7 @@ h1{font-size:26px;margin:0}h2{font-size:19px;margin:0 0 6px}h3{font-size:15.5px;
       <tr><td><code>faits/problematiques.csv</code></td><td>CLPE × problématique</td><td>12 mois</td><td>Période de la source de chaque problématique</td><td>Chaque trimestre</td></tr>
       <tr><td><code>meta.json</code></td><td>1 fichier</td><td>-</td><td>Date de production, périodes de chaque source</td><td>Chaque trimestre (modèle : <code>production/gabarits/meta.json</code>)</td></tr>
       <tr><td><code>ref/metiers.csv</code>, <code>ref/tensions_dares.csv</code>, <code>ref/passage_rome_fap.csv</code></td><td>Métier, famille professionnelle</td><td>Dernier millésime</td><td>-</td><td>Une fois par an (tensions de la Dares publiées à l'automne) ; lignes départementales de la Dares à ajouter</td></tr>
-      <tr><td><code>ref/liens_tdb.csv</code>, <code>ref/leviers.csv</code>, <code>ref/reperes_dispositifs.csv</code>, <code>ref/evaluations*.csv</code></td><td>Paramètres</td><td>-</td><td>-</td><td>À chaque évolution du TdB RPE ou des repères</td></tr>
+      <tr><td><code>ref/liens_tdb.csv</code>, <code>ref/leviers.csv</code>, <code>ref/reperes_dispositifs.csv</code>, <code>ref/publications.csv</code>, <code>ref/reperes_themes.csv</code>, <code>ref/evaluations*.csv</code></td><td>Paramètres</td><td>-</td><td>-</td><td>À chaque évolution du TdB RPE ou des repères</td></tr>
     </tbody></table>
     <p class="note" style="margin-top:10px"><b>Pourquoi 24 mois.</b> Le diagnostic porte sur les 12 derniers mois ; les 12 mois précédents servent à la tendance (année contre année précédente), à la courbe des 12 mois glissants et au rang sur les 6 derniers mois. Les 1 à 3 mois récents donnent l'accès à l'emploi à 1 et 3 mois, encore provisoire. Avec 25 mois disponibles, fournir les 24 cohortes mesurées à 6 mois et le mois suivant : les 24 mois mesurés sont indispensables, les mois récents facultatifs. Les autres fichiers sont déjà cumulés sur 12 mois : aucun détail mensuel n'est nécessaire.</p>
     <p class="note"><b>Exemple : état du TdB RPE au 30/12/2026</b> (mise à jour du 23/12/2026) : D = octobre 2026, O = septembre 2026 (pourvoi des offres), E = septembre 2026, C = avril 2026. Une production faite à cette date donne : <code>sortants_mois</code> de mai 2024 à mai 2026 avec 25 mois (mai 2024 à avril 2026 mesurés à 6 mois, mai 2026 récent) ; <code>demande_offres_mois</code> d'octobre 2024 à octobre 2026 (demande de novembre 2024 à octobre 2026, offres d'octobre 2024 à septembre 2026) ; les fichiers sur 12 mois : sortants de mai 2025 à avril 2026, entrées d'octobre 2025 à septembre 2026, offres d'octobre 2025 à septembre 2026, demande de novembre 2025 à octobre 2026.</p>
@@ -365,6 +367,24 @@ h1{font-size:26px;margin:0}h2{font-size:19px;margin:0 0 6px}h3{font-size:15.5px;
           <tr><td>note</td><td>texte</td><td></td><td>Limite ou précision affichée</td></tr>
         </tbody></table></div>
 
+      <div class="file" style="--c:#2E8B57"><div class="hd"><code>ref/publications.csv</code><span class="tag t-ref">Référentiel</span><span>1 ligne par publication (facultatif)</span></div><div class="use">Page « Repères nationaux » : publications de référence, ce qu'on en retient, thèmes concernés</div>
+        <table><thead><tr><th>Colonne</th><th>Type</th><th>Exemple</th><th>Description</th></tr></thead><tbody>
+          <tr><td>code<span class="k">clé</span></td><td>texte</td><td>DARES_F60</td><td>Identifiant libre</td></tr>
+          <tr><td>titre / editeur / collection / date</td><td>texte</td><td>Dares Focus n° 60, décembre 2025</td><td>Affichés tels quels</td></tr>
+          <tr><td>themes</td><td>texte</td><td>qual|dur</td><td>Thèmes concernés, séparés par « | » : acc, pub, disp, met, qual, dur</td></tr>
+          <tr><td>ce_qu_on_retient</td><td>texte</td><td></td><td>Deux à quatre phrases, chiffres compris, sans point-virgule</td></tr>
+          <tr><td>usage</td><td>texte</td><td>À lire avec les abandons par organisme</td><td>Où la publication éclaire le diagnostic</td></tr>
+          <tr><td>url</td><td>texte</td><td>https://www.bnsp.insee.fr/ark:/12148/...</td><td>De préférence l'archive de la BNSP quand la publication y figure</td></tr>
+        </tbody></table></div>
+
+      <div class="file" style="--c:#2E8B57"><div class="hd"><code>ref/reperes_themes.csv</code><span class="tag t-ref">Référentiel</span><span>1 ligne par repère (facultatif)</span></div><div class="use">Encadrés « Repères nationaux » et « Vigilance » en bas des graphiques et tableaux de chaque thème</div>
+        <table><thead><tr><th>Colonne</th><th>Type</th><th>Exemple</th><th>Description</th></tr></thead><tbody>
+          <tr><td>theme</td><td>texte</td><td>qual</td><td>Thème : acc, pub, disp, met, qual, dur</td></tr>
+          <tr><td>type</td><td>texte</td><td>repere</td><td>repere (encadré « Repères nationaux ») ou vigilance (encadré orange « Vigilance »)</td></tr>
+          <tr><td>titre</td><td>texte</td><td>Ce qui réduit les abandons</td><td>Une ligne, affichée en gras</td></tr>
+          <tr><td>texte</td><td>texte</td><td></td><td>Deux à quatre phrases, chiffres compris, sans point-virgule</td></tr>
+          <tr><td>publications</td><td>texte</td><td>DARES_ABAN21|IPP_EFORM25</td><td>Codes de <code>ref/publications.csv</code>, séparés par « | » : la source et son lien sont repris de ce fichier. Vide pour une aide à la lecture sans source</td></tr>
+        </tbody></table></div>
       <div class="file" style="--c:#2E8B57"><div class="hd"><code>ref/evaluations.csv</code><span class="tag t-ref">Référentiel</span><span>1 ligne par étude nationale (facultatif)</span></div><div class="use">Étape Agir : note de bas de bloc numérotée (une par étude) avec source, méthode, champ et limites ; page Méthode</div>
         <table><thead><tr><th>Colonne</th><th>Type</th><th>Exemple</th><th>Description</th></tr></thead><tbody>
           <tr><td>code_evaluation<span class="k">clé</span></td><td>texte</td><td>DARES2025_RE63</td><td>Identifiant libre</td></tr>
