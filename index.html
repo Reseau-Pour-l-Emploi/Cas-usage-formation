@@ -1033,6 +1033,23 @@ a.ptag:hover{background:#DDE0F3}
 .natf{margin:6px 0 0;padding-top:8px;border-top:1px dashed #C9CDE3;font-size:12px;color:var(--fg3);line-height:1.5}
 .natf a{color:var(--indigo);font-weight:600}
 
+/* matrice du plan : pistes cliquables, réglage dans une fenêtre */
+.m2 button.chip2,.m2nr button.chip2{font:inherit;font-size:12.5px;color:var(--fg1);cursor:pointer;text-align:left;line-height:1.35}
+.m2 button.chip2:hover,.m2nr button.chip2:hover{border-color:var(--indigo);box-shadow:0 0 0 1px var(--indigo)}
+.m2 button.chip2:focus-visible,.m2nr button.chip2:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.m2nr{margin-top:10px;font-size:13px;color:var(--fg2)}
+.m2nr small{color:var(--fg3);margin-right:6px}
+.m2nr .chip2{display:inline-block;font-weight:500;background:var(--white);border:1px dashed #B9BED6;border-radius:999px;padding:3px 10px;margin:4px 6px 0 0;color:var(--fg3)}
+#pop-lev .blv{border:0;padding:0;margin:0}
+.levq{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:14px 0 0;padding:9px 12px;border-radius:10px;background:#F4F5FA;font-size:13px}
+.levq span{color:var(--fg3)}
+.levq b{font-size:14px;color:var(--navy)}
+.levq small{flex-basis:100%;color:var(--fg3)}
+.levq.q-qr{background:#E3F4E9}.levq.q-ps{background:#E3E5F1}.levq.q-df{background:#F5F2EE}.levq.q-ap{background:#FFF4D6}
+.levd{margin:10px 0 0;font-size:13px;line-height:1.5;color:var(--fg2)}
+.levt{margin:10px 0 0;font-size:13px;color:var(--fg2);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+#pop-lev .lgd{margin-top:12px}
+
 .loaderr{background:#FCEADB;color:#7A3B00;padding:12px 16px;font-size:14px}
 .modal{position:fixed;inset:0;z-index:100;background:rgba(13,20,64,.55);display:flex;align-items:flex-start;justify-content:center;padding:max(24px,env(safe-area-inset-top,0px)) 16px 24px;overflow:auto}
 .mbox{background:var(--sable);border-radius:var(--r-lg);width:min(980px,100%);box-shadow:0 20px 60px rgba(13,20,64,.35);padding:18px 20px 20px}
@@ -1474,15 +1491,17 @@ nav.steps ol{flex:1;min-width:0}
   <div class="panel plan" id="plan">
     <div class="kicker">Plan d'action <span class="chip">Toutes les pistes</span></div>
     <h3>L'effet estimé des pistes retenues</h3>
-    <p class="sub">Les pistes se règlent dans chaque thème du <a href="#situer">diagnostic</a>. Le total, la matrice et le <a href="#recap-box" id="toRecap">récapitulatif exportable</a> se mettent à jour</p>
+    <p class="sub">Les pistes se règlent dans chaque thème du <a href="#situer">diagnostic</a> ou en cliquant sur une piste de la matrice. Le total, la matrice et le <a href="#recap-box" id="toRecap">récapitulatif exportable</a> se mettent à jour</p>
     <div class="res" style="margin-top:14px">
       <div><span>Accès à l'emploi dans les 6 mois, aujourd'hui</span><b class="num" id="r-cur"></b></div>
       <div><span>Avec les pistes retenues, dans 12 mois</span><b class="num" id="r-tae"></b></div>
       <div><span>Personnes en plus ayant accédé à l'emploi, sur 12 mois</span><b class="num" id="r-pers"></b></div>
     </div>
     <h4 class="dh">Par où commencer ?</h4>
-    <p class="bls">Classement selon l'effet estimé et la facilité de mise en place. Les pistes non retenues (objectif égal au niveau actuel) n'apparaissent pas.</p>
+    <p class="bls">Classement selon l'effet estimé et la facilité de mise en place. Cliquez sur une piste pour régler son niveau actuel et son objectif : la matrice et le total se mettent à jour.</p>
     <div class="m2" id="m2"></div>
+    <div class="m2nr" id="m2nr"></div>
+    <div class="popsrc" id="pop-lev" hidden></div>
     <div class="m2own" id="m2own"></div>
     <div class="help warn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg><div><b>Une estimation, pas une promesse.</b> Hypothèses : horizon de 12 mois ; même nombre de personnes formées qu'au cours des 12 derniers mois (<span id="hyp-vol"></span>) ; résultats de chaque dispositif, public et domaine identiques à ceux observés aujourd'hui ; contexte économique inchangé. Les pistes modifient la répartition des personnes formées (dispositifs, publics, domaines) ou renforcent l'accompagnement, sans changer leur nombre total. L'effet est proportionnel à l'écart entre la fréquence actuelle et la fréquence visée : passer de « Jamais » à « Systématiquement » donne l'effet maximal estimé pour la piste. Ce calcul sert à comparer les pistes entre elles. Pour les pistes sans donnée directe dans le tableau de bord (immersion, parcours, prérequis, freins, alternance), l'effet maximal repose sur une hypothèse forfaitaire : par exemple, une vérification systématique des prérequis ferait gagner jusqu'à 4 points d'accès à l'emploi sur les formations collectives. Former davantage les publics prioritaires peut baisser un peu le taux moyen, car ces publics trouvent plus difficilement un emploi, mais c'est à eux que la formation apporte le plus.</div></div>
   </div>
@@ -3000,8 +3019,11 @@ function APP() {
     var vals = LEV.map(function (l) { return e[l.id]; }), srt = vals.slice().sort(function (a, b) { return a - b; }), thr = srt[Math.floor(srt.length / 2)];
     var Q = {qr:[], ps:[], ap:[], df:[], nr:[]};
     LEV.forEach(function (l, i) { var hi = vals[i] >= thr && vals[i] > 0, ez = l.fa >= 3; if (LVL[l.id].g <= LVL[l.id].c) { Q.nr.push(l); return; } Q[hi ? (ez ? 'qr' : 'ps') : (ez ? 'ap' : 'df')].push(l); });
-    function box(k, title, sub, bg) { return '<div style="background:' + bg + '"><h4>' + title + '</h4><small>' + sub + '</small>' + (Q[k].length ? Q[k].map(function (l) { return '<span class="chip2' + (A.LD && A.LD[l.id] && A.LD[l.id].k === 'sig' ? ' sig' : '') + '">' + l.h + '</span>'; }).join('') : '<small>Aucune piste</small>') + '</div>'; }
+    function box(k, title, sub, bg) { return '<div style="background:' + bg + '"><h4>' + title + '</h4><small>' + sub + '</small>' + (Q[k].length ? Q[k].map(function (l) { return m2Chip(A, l); }).join('') : '<small>Aucune piste</small>') + '</div>'; }
     $('m2').innerHTML = box('ps', 'À préparer', 'Effet important, plus long à mettre en place', '#E3E5F1') + box('qr', 'À lancer en priorité', 'Effet important, facile à mettre en place', '#E3F4E9') + box('df', 'À reporter', 'Effet limité, difficile', '#F5F2EE') + box('ap', 'En complément', 'Effet limité, facile', '#FFF4D6');
+    M2Q = {}; Object.keys(Q).forEach(function (k) { Q[k].forEach(function (l) { M2Q[l.id] = k; }); });
+    $('m2nr').innerHTML = Q.nr.length ? '<b>Pistes non retenues</b> <small>(objectif égal au niveau actuel)</small> ' + Q.nr.map(function (l) { return m2Chip(A, l); }).join('') : '';
+    levPopSync();
     renderOwnMat();
     renderRecap();
     BLE = e;
@@ -3663,6 +3685,31 @@ function APP() {
     });
   }
   renderNat();
+
+  /* ---------- régler une piste depuis la matrice du plan d'action ---------- */
+  var M2Q = {}, M2L = {qr:'À lancer en priorité', ps:'À préparer', ap:'En complément', df:'À reporter', nr:'Non retenue'};
+  function m2Chip(A, l) { return '<button type="button" class="chip2 m2go' + (A.LD && A.LD[l.id] && A.LD[l.id].k === 'sig' ? ' sig' : '') + '" data-lev="' + l.id + '" title="Régler cette piste">' + l.h + '</button>'; }
+  function levPopSync() {
+    var n = $('pop-lev'), id = n && !n.hidden ? n.getAttribute('data-lev') : ''; if (!id) return;
+    var k = M2Q[id] || 'nr', q = $('levQ');
+    if (q) { q.className = 'levq q-' + k; q.innerHTML = '<span>Place dans la matrice</span><b>' + M2L[k] + '</b>' + (k === 'nr' ? '<small>Objectif égal au niveau actuel : la piste ne compte pas dans le total.</small>' : ''); }
+    if (typeof XP !== 'undefined' && XP && XP.n === n) XP.r = document.querySelector('#m2 [data-lev="' + id + '"], #m2nr [data-lev="' + id + '"]') || $('m2');
+  }
+  function openLev(id, src) {
+    var l = levById(id), n = $('pop-lev'); if (!l || !n || !CUR) return;
+    var th = Object.keys(BLEV).filter(function (b) { return BLEV[b].indexOf(id) >= 0; }), ld = CUR.LD ? CUR.LD[id] : null;
+    n.setAttribute('data-lev', id);
+    n.innerHTML = levRow(l, !!(PRE.lev && PRE.lev[id])) + '<p id="levQ" class="levq"></p>' +
+      (ld ? '<p class="levd"><span class="ldb ' + ld.k + '">' + LDL[ld.k] + '</span> ' + ld.txt + '</p>' : '') +
+      (th.length ? '<p class="levt">' + (th.length > 1 ? 'Thèmes d\'où vient la piste' : 'Thème d\'où vient la piste') + ' : ' + th.map(function (b) { return thChip(b, ' data-open'); }).join(' ') + '</p>' : '') +
+      '<p class="lgd">Le réglage vaut partout : thème, matrice, total et récapitulatif exportable.</p>';
+    openPop('pop-lev', 'Régler la piste', src);
+    updBlv(); levPopSync();
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('.m2go[data-lev]') : null; if (!b) return;
+    e.preventDefault(); openLev(b.getAttribute('data-lev'), b);
+  });
 
   /* ---------- « Pour aller plus loin : demander un appui » (meta.json appui) ---------- */
   function renderAppui() {
